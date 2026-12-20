@@ -1,0 +1,689 @@
+business_id,city,category,price_pkr,segment,is_synthetic,caveat
+SYN00121,Rawalpindi,Hotel,13500.0,0,True,SYNTHETIC input: pipeline test
+SYN00332,Lahore,Fast Food,760.0,1,True,SYNTHETIC input: pipeline test
+SYN00040,Faisalabad,Restaurant,1750.0,1,True,SYNTHETIC input: pipeline test
+SYN00638,Peshawar,Cafe,860.0,1,True,SYNTHETIC input: pipeline test
+SYN00515,Lahore,Resort,25700.0,0,True,SYNTHETIC input: pipeline test
+SYN00533,Islamabad,Guest House,10700.0,0,True,SYNTHETIC input: pipeline test
+SYN00066,Rawalpindi,Hotel,12600.0,0,True,SYNTHETIC input: pipeline test
+SYN00501,Peshawar,Cafe,1420.0,1,True,SYNTHETIC input: pipeline test
+SYN00079,Rawalpindi,Fast Food,850.0,1,True,SYNTHETIC input: pipeline test
+SYN00656,Lahore,Hotel,10200.0,0,True,SYNTHETIC input: pipeline test
+SYN00488,Lahore,Glamping,5100.0,0,True,SYNTHETIC input: pipeline test
+SYN00098,Karachi,Guest House,4100.0,0,True,SYNTHETIC input: pipeline test
+SYN00699,Faisalabad,Cafe,1380.0,1,True,SYNTHETIC input: pipeline test
+SYN00085,Karachi,Glamping,12500.0,0,True,SYNTHETIC input: pipeline test
+SYN00209,Karachi,Resort,18500.0,0,True,SYNTHETIC input: pipeline test
+SYN00423,Karachi,Cloud Kitchen,1070.0,1,True,SYNTHETIC input: pipeline test
+SYN00240,Karachi,Hotel,7200.0,0,True,SYNTHETIC input: pipeline test
+SYN00266,Karachi,Restaurant,1770.0,1,True,SYNTHETIC input: pipeline test
+SYN00012_dup,Skardu,Fast Food,520.0,1,True,SYNTHETIC input: pipeline test
+SYN00559,Rawalpindi,Cafe,1280.0,1,True,SYNTHETIC input: pipeline test
+SYN00055,Peshawar,Fast Food,860.0,1,True,SYNTHETIC input: pipeline test
+SYN00210,Rawalpindi,Resort,30600.0,0,True,SYNTHETIC input: pipeline test
+SYN00685,Faisalabad,Glamping,6900.0,0,True,SYNTHETIC input: pipeline test
+SYN00591,Skardu,Restaurant,2000.0,1,True,SYNTHETIC input: pipeline test
+SYN00182,Skardu,Cafe,920.0,1,True,SYNTHETIC input: pipeline test
+SYN00132,Skardu,Cafe,1330.0,1,True,SYNTHETIC input: pipeline test
+SYN00228,Rawalpindi,Cloud Kitchen,1660.0,1,True,SYNTHETIC input: pipeline test
+SYN00073,Hunza,Cafe,1500.0,1,True,SYNTHETIC input: pipeline test
+SYN00087,Peshawar,Cloud Kitchen,2560.0,1,True,SYNTHETIC input: pipeline test
+SYN00378,Islamabad,Restaurant,1810.0,1,True,SYNTHETIC input: pipeline test
+SYN00351,Faisalabad,Fast Food,1410.0,1,True,SYNTHETIC input: pipeline test
+SYN00119,Islamabad,Cafe,1050.0,1,True,SYNTHETIC input: pipeline test
+SYN00364,Karachi,Cafe,530.0,1,True,SYNTHETIC input: pipeline test
+SYN00470,Rawalpindi,Hotel,15300.0,0,True,SYNTHETIC input: pipeline test
+SYN00082,Islamabad,Wedding Hall,1890.0,1,True,SYNTHETIC input: pipeline test
+SYN00368,Peshawar,Fast Food,1030.0,1,True,SYNTHETIC input: pipeline test
+SYN00078,Faisalabad,Guest House,6900.0,0,True,SYNTHETIC input: pipeline test
+SYN00513,Karachi,Cafe,1620.0,1,True,SYNTHETIC input: pipeline test
+SYN00137,Swat,Fast Food,820.0,1,True,SYNTHETIC input: pipeline test
+SYN00572,Hunza,Restaurant,2250.0,1,True,SYNTHETIC input: pipeline test
+SYN00134,Lahore,Fast Food,780.0,1,True,SYNTHETIC input: pipeline test
+SYN00568,Karachi,Glamping,11300.0,0,True,SYNTHETIC input: pipeline test
+SYN00613,Unknown,Cafe,1260.0,1,True,SYNTHETIC input: pipeline test
+SYN00255,Lahore,Wedding Hall,1540.0,1,True,SYNTHETIC input: pipeline test
+SYN00212,Rawalpindi,Wedding Hall,1370.0,1,True,SYNTHETIC input: pipeline test
+SYN00050,Karachi,Cloud Kitchen,1590.0,1,True,SYNTHETIC input: pipeline test
+SYN00336,Faisalabad,Cafe,1200.0,1,True,SYNTHETIC input: pipeline test
+SYN00512,Hunza,Cloud Kitchen,1360.0,1,True,SYNTHETIC input: pipeline test
+SYN00213,Lahore,Wedding Hall,1510.0,1,True,SYNTHETIC input: pipeline test
+SYN00445,Lahore,Restaurant,2010.0,1,True,SYNTHETIC input: pipeline test
+SYN00110,Skardu,Glamping,11400.0,0,True,SYNTHETIC input: pipeline test
+SYN00159,Peshawar,Restaurant,1340.0,1,True,SYNTHETIC input: pipeline test
+SYN00580,Lahore,Cafe,1270.0,1,True,SYNTHETIC input: pipeline test
+SYN00319,Lahore,Hotel,6100.0,0,True,SYNTHETIC input: pipeline test
+SYN00322,Islamabad,Fast Food,840.0,1,True,SYNTHETIC input: pipeline test
+SYN00596,Lahore,Restaurant,1810.0,1,True,SYNTHETIC input: pipeline test
+SYN00064,Murree,Hotel,7500.0,0,True,SYNTHETIC input: pipeline test
+SYN00211,Unknown,Fast Food,970.0,1,True,SYNTHETIC input: pipeline test
+SYN00654,Lahore,Restaurant,2020.0,1,True,SYNTHETIC input: pipeline test
+SYN00454,Karachi,Guest House,5700.0,0,True,SYNTHETIC input: pipeline test
+SYN00361,Skardu,Glamping,6900.0,0,True,SYNTHETIC input: pipeline test
+SYN00356,Rawalpindi,Fast Food,790.0,1,True,SYNTHETIC input: pipeline test
+SYN00678,Islamabad,Wedding Hall,1220.0,1,True,SYNTHETIC input: pipeline test
+SYN00183,Rawalpindi,Wedding Hall,1140.0,1,True,SYNTHETIC input: pipeline test
+SYN00526,Islamabad,Wedding Hall,2020.0,1,True,SYNTHETIC input: pipeline test
+SYN00410,Swat,Guest House,10400.0,0,True,SYNTHETIC input: pipeline test
+SYN00287,Karachi,Restaurant,2210.0,1,True,SYNTHETIC input: pipeline test
+SYN00595,Karachi,Restaurant,810.0,1,True,SYNTHETIC input: pipeline test
+SYN00667,Murree,Guest House,6300.0,0,True,SYNTHETIC input: pipeline test
+SYN00429,Karachi,Cafe,1480.0,1,True,SYNTHETIC input: pipeline test
+SYN00666,Peshawar,Cafe,1180.0,1,True,SYNTHETIC input: pipeline test
+SYN00507,Lahore,Cafe,2280.0,1,True,SYNTHETIC input: pipeline test
+SYN00406,Hunza,Fast Food,740.0,1,True,SYNTHETIC input: pipeline test
+SYN00102,Peshawar,Restaurant,1950.0,1,True,SYNTHETIC input: pipeline test
+SYN00295,Hunza,Wedding Hall,900.0,1,True,SYNTHETIC input: pipeline test
+SYN00193,Karachi,Resort,25100.0,0,True,SYNTHETIC input: pipeline test
+SYN00622,Islamabad,Restaurant,1710.0,1,True,SYNTHETIC input: pipeline test
+SYN00381,Unknown,Resort,26900.0,0,True,SYNTHETIC input: pipeline test
+SYN00643,Karachi,Restaurant,1390.0,1,True,SYNTHETIC input: pipeline test
+SYN00603,Skardu,Fast Food,1220.0,1,True,SYNTHETIC input: pipeline test
+SYN00621,Murree,Restaurant,1780.0,1,True,SYNTHETIC input: pipeline test
+SYN00032,Swat,Hotel,16000.0,0,True,SYNTHETIC input: pipeline test
+SYN00307,Islamabad,Wedding Hall,920.0,1,True,SYNTHETIC input: pipeline test
+SYN00635,Karachi,Glamping,6600.0,0,True,SYNTHETIC input: pipeline test
+SYN00653,Peshawar,Resort,32200.0,0,True,SYNTHETIC input: pipeline test
+SYN00394,Unknown,Resort,28900.0,0,True,SYNTHETIC input: pipeline test
+SYN00618,Lahore,Hotel,11000.0,0,True,SYNTHETIC input: pipeline test
+SYN00056,Murree,Guest House,9900.0,0,True,SYNTHETIC input: pipeline test
+SYN00149,Islamabad,Guest House,4500.0,0,True,SYNTHETIC input: pipeline test
+SYN00333,Peshawar,Restaurant,1180.0,1,True,SYNTHETIC input: pipeline test
+SYN00325,Hunza,Cafe,1000.0,1,True,SYNTHETIC input: pipeline test
+SYN00383,Murree,Wedding Hall,1800.0,1,True,SYNTHETIC input: pipeline test
+SYN00077,Lahore,Cafe,660.0,1,True,SYNTHETIC input: pipeline test
+SYN00003,Hunza,Guest House,9300.0,0,True,SYNTHETIC input: pipeline test
+SYN00248,Islamabad,Cloud Kitchen,980.0,1,True,SYNTHETIC input: pipeline test
+SYN00523,Karachi,Wedding Hall,2030.0,1,True,SYNTHETIC input: pipeline test
+SYN00446,Peshawar,Restaurant,2180.0,1,True,SYNTHETIC input: pipeline test
+SYN00238_dup,Murree,Hotel,13000.0,0,True,SYNTHETIC input: pipeline test
+SYN00687,Islamabad,Fast Food,970.0,1,True,SYNTHETIC input: pipeline test
+SYN00345,Murree,Hotel,10500.0,0,True,SYNTHETIC input: pipeline test
+SYN00197,Faisalabad,Resort,13000.0,0,True,SYNTHETIC input: pipeline test
+SYN00301,Murree,Hotel,12300.0,0,True,SYNTHETIC input: pipeline test
+SYN00674,Peshawar,Cloud Kitchen,1650.0,1,True,SYNTHETIC input: pipeline test
+SYN00330,Lahore,Restaurant,1080.0,1,True,SYNTHETIC input: pipeline test
+SYN00491,Peshawar,Restaurant,1810.0,1,True,SYNTHETIC input: pipeline test
+SYN00413,Karachi,Cafe,2230.0,1,True,SYNTHETIC input: pipeline test
+SYN00335,Karachi,Restaurant,1660.0,1,True,SYNTHETIC input: pipeline test
+SYN00532,Peshawar,Cafe,1170.0,1,True,SYNTHETIC input: pipeline test
+SYN00136,Karachi,Cafe,980.0,1,True,SYNTHETIC input: pipeline test
+SYN00091,Karachi,Guest House,8800.0,0,True,SYNTHETIC input: pipeline test
+SYN00146,Lahore,Wedding Hall,1070.0,1,True,SYNTHETIC input: pipeline test
+SYN00370,Skardu,Restaurant,1390.0,1,True,SYNTHETIC input: pipeline test
+SYN00558,Islamabad,Cloud Kitchen,900.0,1,True,SYNTHETIC input: pipeline test
+SYN00061,Faisalabad,Fast Food,560.0,1,True,SYNTHETIC input: pipeline test
+SYN00165,Rawalpindi,Hotel,12500.0,0,True,SYNTHETIC input: pipeline test
+SYN00031,Murree,Restaurant,2560.0,1,True,SYNTHETIC input: pipeline test
+SYN00070,Islamabad,Cafe,1710.0,1,True,SYNTHETIC input: pipeline test
+SYN00531,Peshawar,Guest House,4300.0,0,True,SYNTHETIC input: pipeline test
+SYN00245,Faisalabad,Restaurant,1660.0,1,True,SYNTHETIC input: pipeline test
+SYN00045,Hunza,Restaurant,1970.0,1,True,SYNTHETIC input: pipeline test
+SYN00285,Rawalpindi,Guest House,4700.0,0,True,SYNTHETIC input: pipeline test
+SYN00071,Lahore,Resort,17500.0,0,True,SYNTHETIC input: pipeline test
+SYN00399,Islamabad,Cloud Kitchen,1660.0,1,True,SYNTHETIC input: pipeline test
+SYN00382,Skardu,Wedding Hall,2420.0,1,True,SYNTHETIC input: pipeline test
+SYN00672,Rawalpindi,Wedding Hall,1690.0,1,True,SYNTHETIC input: pipeline test
+SYN00329,Faisalabad,Fast Food,790.0,1,True,SYNTHETIC input: pipeline test
+SYN00341,Karachi,Hotel,13200.0,0,True,SYNTHETIC input: pipeline test
+SYN00156,Peshawar,Restaurant,1860.0,1,True,SYNTHETIC input: pipeline test
+SYN00216,Peshawar,Glamping,6300.0,0,True,SYNTHETIC input: pipeline test
+SYN00587,Karachi,Restaurant,2490.0,1,True,SYNTHETIC input: pipeline test
+SYN00166,Islamabad,Wedding Hall,1540.0,1,True,SYNTHETIC input: pipeline test
+SYN00696,Rawalpindi,Guest House,5500.0,0,True,SYNTHETIC input: pipeline test
+SYN00007,Murree,Fast Food,1220.0,1,True,SYNTHETIC input: pipeline test
+SYN00258,Karachi,Restaurant,1430.0,1,True,SYNTHETIC input: pipeline test
+SYN00549,Murree,Wedding Hall,1480.0,1,True,SYNTHETIC input: pipeline test
+SYN00221,Lahore,Hotel,8200.0,0,True,SYNTHETIC input: pipeline test
+SYN00430,Murree,Glamping,10900.0,0,True,SYNTHETIC input: pipeline test
+SYN00133,Rawalpindi,Restaurant,2230.0,1,True,SYNTHETIC input: pipeline test
+SYN00293,Skardu,Fast Food,780.0,1,True,SYNTHETIC input: pipeline test
+SYN00042,Hunza,Hotel,19100.0,0,True,SYNTHETIC input: pipeline test
+SYN00109,Unknown,Restaurant,870.0,1,True,SYNTHETIC input: pipeline test
+SYN00265,Skardu,Glamping,6700.0,0,True,SYNTHETIC input: pipeline test
+SYN00057,Islamabad,Restaurant,1130.0,1,True,SYNTHETIC input: pipeline test
+SYN00205,Karachi,Glamping,7200.0,0,True,SYNTHETIC input: pipeline test
+SYN00320,Swat,Restaurant,1350.0,1,True,SYNTHETIC input: pipeline test
+SYN00530,Lahore,Hotel,12700.0,0,True,SYNTHETIC input: pipeline test
+SYN00025,Murree,Hotel,8500.0,0,True,SYNTHETIC input: pipeline test
+SYN00232,Islamabad,Restaurant,1260.0,1,True,SYNTHETIC input: pipeline test
+SYN00175,Karachi,Fast Food,780.0,1,True,SYNTHETIC input: pipeline test
+SYN00297,Swat,Cafe,1510.0,1,True,SYNTHETIC input: pipeline test
+SYN00632,Hunza,Restaurant,1300.0,1,True,SYNTHETIC input: pipeline test
+SYN00546,Islamabad,Resort,14100.0,0,True,SYNTHETIC input: pipeline test
+SYN00111,Islamabad,Hotel,15600.0,0,True,SYNTHETIC input: pipeline test
+SYN00083,Murree,Restaurant,2040.0,1,True,SYNTHETIC input: pipeline test
+SYN00052,Karachi,Restaurant,1510.0,1,True,SYNTHETIC input: pipeline test
+SYN00291,Hunza,Cafe,1220.0,1,True,SYNTHETIC input: pipeline test
+SYN00592,Islamabad,Cafe,1000.0,1,True,SYNTHETIC input: pipeline test
+SYN00500,Rawalpindi,Fast Food,710.0,1,True,SYNTHETIC input: pipeline test
+SYN00412,Faisalabad,Restaurant,1370.0,1,True,SYNTHETIC input: pipeline test
+SYN00251,Faisalabad,Cafe,880.0,1,True,SYNTHETIC input: pipeline test
+SYN00576,Rawalpindi,Restaurant,1480.0,1,True,SYNTHETIC input: pipeline test
+SYN00019,Hunza,Cafe,900.0,1,True,SYNTHETIC input: pipeline test
+SYN00337,Karachi,Restaurant,2100.0,1,True,SYNTHETIC input: pipeline test
+SYN00671,Karachi,Hotel,15400.0,0,True,SYNTHETIC input: pipeline test
+SYN00479,Faisalabad,Guest House,5400.0,0,True,SYNTHETIC input: pipeline test
+SYN00236,Murree,Guest House,8100.0,0,True,SYNTHETIC input: pipeline test
+SYN00062,Islamabad,Guest House,3700.0,0,True,SYNTHETIC input: pipeline test
+SYN00391,Faisalabad,Resort,20700.0,0,True,SYNTHETIC input: pipeline test
+SYN00400,Islamabad,Guest House,4600.0,0,True,SYNTHETIC input: pipeline test
+SYN00030,Peshawar,Restaurant,1800.0,1,True,SYNTHETIC input: pipeline test
+SYN00200,Lahore,Cafe,1210.0,1,True,SYNTHETIC input: pipeline test
+SYN00588,Lahore,Restaurant,1610.0,1,True,SYNTHETIC input: pipeline test
+SYN00261,Karachi,Cafe,1500.0,1,True,SYNTHETIC input: pipeline test
+SYN00350,Karachi,Resort,18700.0,0,True,SYNTHETIC input: pipeline test
+SYN00620,Karachi,Cloud Kitchen,1220.0,1,True,SYNTHETIC input: pipeline test
+SYN00214,Murree,Glamping,8000.0,0,True,SYNTHETIC input: pipeline test
+SYN00651,Islamabad,Fast Food,820.0,1,True,SYNTHETIC input: pipeline test
+SYN00363,Karachi,Resort,18100.0,0,True,SYNTHETIC input: pipeline test
+SYN00627,Murree,Restaurant,1580.0,1,True,SYNTHETIC input: pipeline test
+SYN00249,Islamabad,Wedding Hall,1400.0,1,True,SYNTHETIC input: pipeline test
+SYN00347,Swat,Guest House,2000.0,0,True,SYNTHETIC input: pipeline test
+SYN00433,Peshawar,Hotel,13700.0,0,True,SYNTHETIC input: pipeline test
+SYN00177,Islamabad,Restaurant,2300.0,1,True,SYNTHETIC input: pipeline test
+SYN00235,Skardu,Fast Food,770.0,1,True,SYNTHETIC input: pipeline test
+SYN00540,Hunza,Hotel,17400.0,0,True,SYNTHETIC input: pipeline test
+SYN00432,Murree,Restaurant,2770.0,1,True,SYNTHETIC input: pipeline test
+SYN00555,Karachi,Hotel,12400.0,0,True,SYNTHETIC input: pipeline test
+SYN00673,Swat,Restaurant,2630.0,1,True,SYNTHETIC input: pipeline test
+SYN00164,Karachi,Cafe,1320.0,1,True,SYNTHETIC input: pipeline test
+SYN00303,Rawalpindi,Hotel,16900.0,0,True,SYNTHETIC input: pipeline test
+SYN00630,Murree,Guest House,5100.0,0,True,SYNTHETIC input: pipeline test
+SYN00602,Murree,Cafe,1000.0,1,True,SYNTHETIC input: pipeline test
+SYN00447,Swat,Fast Food,650.0,1,True,SYNTHETIC input: pipeline test
+SYN00528,Swat,Restaurant,2330.0,1,True,SYNTHETIC input: pipeline test
+SYN00315,Islamabad,Restaurant,2030.0,1,True,SYNTHETIC input: pipeline test
+SYN00431,Skardu,Glamping,10000.0,0,True,SYNTHETIC input: pipeline test
+SYN00105,Murree,Hotel,18700.0,0,True,SYNTHETIC input: pipeline test
+SYN00115,Karachi,Hotel,13900.0,0,True,SYNTHETIC input: pipeline test
+SYN00645,Faisalabad,Glamping,7000.0,0,True,SYNTHETIC input: pipeline test
+SYN00550,Islamabad,Wedding Hall,2380.0,1,True,SYNTHETIC input: pipeline test
+SYN00644,Lahore,Cafe,1000.0,1,True,SYNTHETIC input: pipeline test
+SYN00276,Islamabad,Cafe,1800.0,1,True,SYNTHETIC input: pipeline test
+SYN00093,Islamabad,Restaurant,1850.0,1,True,SYNTHETIC input: pipeline test
+SYN00008,Murree,Fast Food,620.0,1,True,SYNTHETIC input: pipeline test
+SYN00090,Rawalpindi,Cafe,690.0,1,True,SYNTHETIC input: pipeline test
+SYN00544,Swat,Hotel,15700.0,0,True,SYNTHETIC input: pipeline test
+SYN00517,Lahore,Restaurant,1160.0,1,True,SYNTHETIC input: pipeline test
+SYN00537,Rawalpindi,Guest House,11100.0,0,True,SYNTHETIC input: pipeline test
+SYN00396,Islamabad,Restaurant,1540.0,1,True,SYNTHETIC input: pipeline test
+SYN00483,Rawalpindi,Hotel,15800.0,0,True,SYNTHETIC input: pipeline test
+SYN00224,Swat,Cafe,1520.0,1,True,SYNTHETIC input: pipeline test
+SYN00141,Islamabad,Hotel,12200.0,0,True,SYNTHETIC input: pipeline test
+SYN00029,Karachi,Restaurant,2010.0,1,True,SYNTHETIC input: pipeline test
+SYN00044,Lahore,Hotel,10200.0,0,True,SYNTHETIC input: pipeline test
+SYN00043,Peshawar,Cloud Kitchen,1120.0,1,True,SYNTHETIC input: pipeline test
+SYN00074,Lahore,Cloud Kitchen,730.0,1,True,SYNTHETIC input: pipeline test
+SYN00168,Murree,Fast Food,1280.0,1,True,SYNTHETIC input: pipeline test
+SYN00358,Murree,Guest House,8200.0,0,True,SYNTHETIC input: pipeline test
+SYN00628,Karachi,Cafe,2060.0,1,True,SYNTHETIC input: pipeline test
+SYN00067,Rawalpindi,Guest House,6400.0,0,True,SYNTHETIC input: pipeline test
+SYN00339,Karachi,Restaurant,1350.0,1,True,SYNTHETIC input: pipeline test
+SYN00585,Skardu,Wedding Hall,1040.0,1,True,SYNTHETIC input: pipeline test
+SYN00179,Skardu,Cafe,1650.0,1,True,SYNTHETIC input: pipeline test
+SYN00282,Lahore,Cloud Kitchen,860.0,1,True,SYNTHETIC input: pipeline test
+SYN00616,Unknown,Fast Food,1130.0,1,True,SYNTHETIC input: pipeline test
+SYN00427,Lahore,Restaurant,1410.0,1,True,SYNTHETIC input: pipeline test
+SYN00312,Islamabad,Cafe,1280.0,1,True,SYNTHETIC input: pipeline test
+SYN00443,Peshawar,Cloud Kitchen,1040.0,1,True,SYNTHETIC input: pipeline test
+SYN00178,Swat,Restaurant,2470.0,1,True,SYNTHETIC input: pipeline test
+SYN00480,Islamabad,Guest House,8900.0,0,True,SYNTHETIC input: pipeline test
+SYN00468,Swat,Cafe,1350.0,1,True,SYNTHETIC input: pipeline test
+SYN00084,Karachi,Cafe,1320.0,1,True,SYNTHETIC input: pipeline test
+SYN00219,Skardu,Restaurant,1790.0,1,True,SYNTHETIC input: pipeline test
+SYN00648,Rawalpindi,Restaurant,2990.0,1,True,SYNTHETIC input: pipeline test
+SYN00376,Karachi,Restaurant,1210.0,1,True,SYNTHETIC input: pipeline test
+SYN00495,Murree,Wedding Hall,1220.0,1,True,SYNTHETIC input: pipeline test
+SYN00484,Lahore,Guest House,5000.0,0,True,SYNTHETIC input: pipeline test
+SYN00080,Murree,Cloud Kitchen,1750.0,1,True,SYNTHETIC input: pipeline test
+SYN00024,Unknown,Glamping,8500.0,0,True,SYNTHETIC input: pipeline test
+SYN00016,Lahore,Guest House,2900.0,0,True,SYNTHETIC input: pipeline test
+SYN00551,Islamabad,Hotel,13600.0,0,True,SYNTHETIC input: pipeline test
+SYN00409,Karachi,Glamping,10400.0,0,True,SYNTHETIC input: pipeline test
+SYN00324,Rawalpindi,Cafe,880.0,1,True,SYNTHETIC input: pipeline test
+SYN00292,Karachi,Fast Food,780.0,1,True,SYNTHETIC input: pipeline test
+SYN00438,Rawalpindi,Restaurant,1210.0,1,True,SYNTHETIC input: pipeline test
+SYN00334,Hunza,Wedding Hall,1510.0,1,True,SYNTHETIC input: pipeline test
+SYN00327,Murree,Wedding Hall,1650.0,1,True,SYNTHETIC input: pipeline test
+SYN00260,Faisalabad,Cafe,700.0,1,True,SYNTHETIC input: pipeline test
+SYN00138,Islamabad,Glamping,7300.0,0,True,SYNTHETIC input: pipeline test
+SYN00395,Karachi,Cafe,1360.0,1,True,SYNTHETIC input: pipeline test
+SYN00520,Hunza,Hotel,9700.0,0,True,SYNTHETIC input: pipeline test
+SYN00034,Islamabad,Restaurant,1680.0,1,True,SYNTHETIC input: pipeline test
+SYN00626,Islamabad,Wedding Hall,3180.0,1,True,SYNTHETIC input: pipeline test
+SYN00357,Murree,Wedding Hall,1460.0,1,True,SYNTHETIC input: pipeline test
+SYN00010,Islamabad,Restaurant,1630.0,1,True,SYNTHETIC input: pipeline test
+SYN00250,Islamabad,Restaurant,1810.0,1,True,SYNTHETIC input: pipeline test
+SYN00023,Swat,Hotel,15800.0,0,True,SYNTHETIC input: pipeline test
+SYN00222,Islamabad,Cloud Kitchen,600.0,1,True,SYNTHETIC input: pipeline test
+SYN00660,Islamabad,Guest House,8900.0,0,True,SYNTHETIC input: pipeline test
+SYN00397,Hunza,Guest House,5800.0,0,True,SYNTHETIC input: pipeline test
+SYN00355,Islamabad,Resort,15300.0,0,True,SYNTHETIC input: pipeline test
+SYN00600,Faisalabad,Restaurant,2390.0,1,True,SYNTHETIC input: pipeline test
+SYN00204,Karachi,Restaurant,1200.0,1,True,SYNTHETIC input: pipeline test
+SYN00458,Islamabad,Hotel,13100.0,0,True,SYNTHETIC input: pipeline test
+SYN00094,Islamabad,Hotel,8900.0,0,True,SYNTHETIC input: pipeline test
+SYN00570,Rawalpindi,Restaurant,1730.0,1,True,SYNTHETIC input: pipeline test
+SYN00519,Karachi,Fast Food,730.0,1,True,SYNTHETIC input: pipeline test
+SYN00437,Karachi,Restaurant,1490.0,1,True,SYNTHETIC input: pipeline test
+SYN00185,Murree,Guest House,8100.0,0,True,SYNTHETIC input: pipeline test
+SYN00579,Hunza,Cloud Kitchen,740.0,1,True,SYNTHETIC input: pipeline test
+SYN00444,Lahore,Cloud Kitchen,1440.0,1,True,SYNTHETIC input: pipeline test
+SYN00154,Rawalpindi,Wedding Hall,1470.0,1,True,SYNTHETIC input: pipeline test
+SYN00076,Lahore,Cloud Kitchen,1230.0,1,True,SYNTHETIC input: pipeline test
+SYN00353,Rawalpindi,Resort,57200.0,0,True,SYNTHETIC input: pipeline test
+SYN00278,Rawalpindi,Restaurant,1430.0,1,True,SYNTHETIC input: pipeline test
+SYN00069,Unknown,Hotel,30400.0,0,True,SYNTHETIC input: pipeline test
+SYN00449,Karachi,Restaurant,1540.0,1,True,SYNTHETIC input: pipeline test
+SYN00189,Murree,Guest House,3800.0,0,True,SYNTHETIC input: pipeline test
+SYN00272,Unknown,Hotel,11800.0,0,True,SYNTHETIC input: pipeline test
+SYN00237,Islamabad,Wedding Hall,2050.0,1,True,SYNTHETIC input: pipeline test
+SYN00089,Karachi,Fast Food,800.0,1,True,SYNTHETIC input: pipeline test
+SYN00608,Karachi,Fast Food,1640.0,1,True,SYNTHETIC input: pipeline test
+SYN00118,Peshawar,Cafe,1620.0,1,True,SYNTHETIC input: pipeline test
+SYN00126,Islamabad,Hotel,20400.0,0,True,SYNTHETIC input: pipeline test
+SYN00589,Lahore,Restaurant,1450.0,1,True,SYNTHETIC input: pipeline test
+SYN00290,Karachi,Fast Food,820.0,1,True,SYNTHETIC input: pipeline test
+SYN00239,Karachi,Wedding Hall,2480.0,1,True,SYNTHETIC input: pipeline test
+SYN00001,Murree,Resort,34000.0,0,True,SYNTHETIC input: pipeline test
+SYN00300,Faisalabad,Resort,21500.0,0,True,SYNTHETIC input: pipeline test
+SYN00502,Skardu,Cafe,900.0,1,True,SYNTHETIC input: pipeline test
+SYN00362,Karachi,Cafe,700.0,1,True,SYNTHETIC input: pipeline test
+SYN00279,Hunza,Cafe,1220.0,1,True,SYNTHETIC input: pipeline test
+SYN00117,Murree,Wedding Hall,1310.0,1,True,SYNTHETIC input: pipeline test
+SYN00229,Faisalabad,Cafe,1440.0,1,True,SYNTHETIC input: pipeline test
+SYN00328,Rawalpindi,Restaurant,2640.0,1,True,SYNTHETIC input: pipeline test
+SYN00691,Lahore,Wedding Hall,1120.0,1,True,SYNTHETIC input: pipeline test
+SYN00275,Peshawar,Restaurant,2180.0,1,True,SYNTHETIC input: pipeline test
+SYN00466,Peshawar,Cloud Kitchen,1160.0,1,True,SYNTHETIC input: pipeline test
+SYN00145,Islamabad,Hotel,15100.0,0,True,SYNTHETIC input: pipeline test
+SYN00405,Swat,Hotel,9800.0,0,True,SYNTHETIC input: pipeline test
+SYN00649,Peshawar,Restaurant,2650.0,1,True,SYNTHETIC input: pipeline test
+SYN00522,Islamabad,Guest House,6800.0,0,True,SYNTHETIC input: pipeline test
+SYN00269,Karachi,Cafe,1230.0,1,True,SYNTHETIC input: pipeline test
+SYN00658,Lahore,Restaurant,1450.0,1,True,SYNTHETIC input: pipeline test
+SYN00548,Karachi,Guest House,4200.0,0,True,SYNTHETIC input: pipeline test
+SYN00311,Islamabad,Cafe,1740.0,1,True,SYNTHETIC input: pipeline test
+SYN00047,Islamabad,Restaurant,1640.0,1,True,SYNTHETIC input: pipeline test
+SYN00262,Hunza,Restaurant,1760.0,1,True,SYNTHETIC input: pipeline test
+SYN00196,Karachi,Wedding Hall,2010.0,1,True,SYNTHETIC input: pipeline test
+SYN00669,Lahore,Guest House,4800.0,0,True,SYNTHETIC input: pipeline test
+SYN00108,Lahore,Guest House,10100.0,0,True,SYNTHETIC input: pipeline test
+SYN00486,Islamabad,Cloud Kitchen,1700.0,1,True,SYNTHETIC input: pipeline test
+SYN00536,Lahore,Hotel,29200.0,0,True,SYNTHETIC input: pipeline test
+SYN00343,Murree,Cafe,1580.0,1,True,SYNTHETIC input: pipeline test
+SYN00101,Skardu,Fast Food,730.0,1,True,SYNTHETIC input: pipeline test
+SYN00372,Lahore,Cafe,1690.0,1,True,SYNTHETIC input: pipeline test
+SYN00642,Murree,Cloud Kitchen,960.0,1,True,SYNTHETIC input: pipeline test
+SYN00354,Rawalpindi,Hotel,11000.0,0,True,SYNTHETIC input: pipeline test
+SYN00180,Murree,Cafe,1140.0,1,True,SYNTHETIC input: pipeline test
+SYN00305,Hunza,Cafe,640.0,1,True,SYNTHETIC input: pipeline test
+SYN00425,Faisalabad,Restaurant,2360.0,1,True,SYNTHETIC input: pipeline test
+SYN00690,Rawalpindi,Hotel,13000.0,0,True,SYNTHETIC input: pipeline test
+SYN00150,Karachi,Glamping,6200.0,0,True,SYNTHETIC input: pipeline test
+SYN00125,Karachi,Cloud Kitchen,1880.0,1,True,SYNTHETIC input: pipeline test
+SYN00679,Karachi,Cafe,930.0,1,True,SYNTHETIC input: pipeline test
+SYN00623,Swat,Hotel,15800.0,0,True,SYNTHETIC input: pipeline test
+SYN00186,Faisalabad,Restaurant,2470.0,1,True,SYNTHETIC input: pipeline test
+SYN00451,Karachi,Guest House,5700.0,0,True,SYNTHETIC input: pipeline test
+SYN00508,Hunza,Restaurant,1720.0,1,True,SYNTHETIC input: pipeline test
+SYN00418,Murree,Fast Food,1060.0,1,True,SYNTHETIC input: pipeline test
+SYN00700,Lahore,Restaurant,2730.0,1,True,SYNTHETIC input: pipeline test
+SYN00143,Skardu,Cafe,1250.0,1,True,SYNTHETIC input: pipeline test
+SYN00142,Islamabad,Fast Food,1280.0,1,True,SYNTHETIC input: pipeline test
+SYN00535,Karachi,Guest House,3900.0,0,True,SYNTHETIC input: pipeline test
+SYN00321,Skardu,Wedding Hall,1730.0,1,True,SYNTHETIC input: pipeline test
+SYN00020,Faisalabad,Glamping,14500.0,0,True,SYNTHETIC input: pipeline test
+SYN00173,Lahore,Glamping,9100.0,0,True,SYNTHETIC input: pipeline test
+SYN00583,Karachi,Restaurant,2800.0,1,True,SYNTHETIC input: pipeline test
+SYN00313,Lahore,Restaurant,1040.0,1,True,SYNTHETIC input: pipeline test
+SYN00668,Swat,Hotel,16300.0,0,True,SYNTHETIC input: pipeline test
+SYN00013,Faisalabad,Cloud Kitchen,980.0,1,True,SYNTHETIC input: pipeline test
+SYN00306,Islamabad,Restaurant,1450.0,1,True,SYNTHETIC input: pipeline test
+SYN00026,Lahore,Hotel,13700.0,0,True,SYNTHETIC input: pipeline test
+SYN00534,Faisalabad,Fast Food,1160.0,1,True,SYNTHETIC input: pipeline test
+SYN00170,Swat,Guest House,2300.0,0,True,SYNTHETIC input: pipeline test
+SYN00677,Skardu,Cafe,1500.0,1,True,SYNTHETIC input: pipeline test
+SYN00426,Murree,Cafe,1330.0,1,True,SYNTHETIC input: pipeline test
+SYN00246,Hunza,Resort,33800.0,0,True,SYNTHETIC input: pipeline test
+SYN00299,Murree,Glamping,10200.0,0,True,SYNTHETIC input: pipeline test
+SYN00457,Swat,Hotel,10400.0,0,True,SYNTHETIC input: pipeline test
+SYN00155,Karachi,Guest House,4900.0,0,True,SYNTHETIC input: pipeline test
+SYN00127,Lahore,Cafe,740.0,1,True,SYNTHETIC input: pipeline test
+SYN00496,Rawalpindi,Guest House,3200.0,0,True,SYNTHETIC input: pipeline test
+SYN00342,Swat,Fast Food,580.0,1,True,SYNTHETIC input: pipeline test
+SYN00288,Islamabad,Hotel,15900.0,0,True,SYNTHETIC input: pipeline test
+SYN00114,Rawalpindi,Cafe,600.0,1,True,SYNTHETIC input: pipeline test
+SYN00389,Karachi,Restaurant,1400.0,1,True,SYNTHETIC input: pipeline test
+SYN00174,Skardu,Restaurant,1510.0,1,True,SYNTHETIC input: pipeline test
+SYN00599,Swat,Fast Food,710.0,1,True,SYNTHETIC input: pipeline test
+SYN00590,Karachi,Cafe,1640.0,1,True,SYNTHETIC input: pipeline test
+SYN00058,Rawalpindi,Wedding Hall,1720.0,1,True,SYNTHETIC input: pipeline test
+SYN00223,Faisalabad,Cafe,1200.0,1,True,SYNTHETIC input: pipeline test
+SYN00281,Karachi,Glamping,6900.0,0,True,SYNTHETIC input: pipeline test
+SYN00018,Karachi,Hotel,20400.0,0,True,SYNTHETIC input: pipeline test
+SYN00659,Faisalabad,Fast Food,1140.0,1,True,SYNTHETIC input: pipeline test
+SYN00323,Lahore,Glamping,10200.0,0,True,SYNTHETIC input: pipeline test
+SYN00256,Murree,Wedding Hall,1990.0,1,True,SYNTHETIC input: pipeline test
+SYN00440,Faisalabad,Fast Food,560.0,1,True,SYNTHETIC input: pipeline test
+SYN00688,Swat,Restaurant,1520.0,1,True,SYNTHETIC input: pipeline test
+SYN00191,Skardu,Restaurant,2040.0,1,True,SYNTHETIC input: pipeline test
+SYN00463,Swat,Cloud Kitchen,1740.0,1,True,SYNTHETIC input: pipeline test
+SYN00634,Islamabad,Glamping,9100.0,0,True,SYNTHETIC input: pipeline test
+SYN00597,Peshawar,Hotel,16600.0,0,True,SYNTHETIC input: pipeline test
+SYN00095,Lahore,Hotel,8600.0,0,True,SYNTHETIC input: pipeline test
+SYN00181,Skardu,Restaurant,1240.0,1,True,SYNTHETIC input: pipeline test
+SYN00302,Karachi,Restaurant,2010.0,1,True,SYNTHETIC input: pipeline test
+SYN00450,Unknown,Wedding Hall,1330.0,1,True,SYNTHETIC input: pipeline test
+SYN00527,Swat,Restaurant,1810.0,1,True,SYNTHETIC input: pipeline test
+SYN00686,Lahore,Hotel,10600.0,0,True,SYNTHETIC input: pipeline test
+SYN00633,Karachi,Cafe,1550.0,1,True,SYNTHETIC input: pipeline test
+SYN00452,Skardu,Wedding Hall,1580.0,1,True,SYNTHETIC input: pipeline test
+SYN00006,Swat,Cafe,1750.0,1,True,SYNTHETIC input: pipeline test
+SYN00046,Murree,Restaurant,2210.0,1,True,SYNTHETIC input: pipeline test
+SYN00421,Faisalabad,Fast Food,750.0,1,True,SYNTHETIC input: pipeline test
+SYN00584,Islamabad,Cafe,1190.0,1,True,SYNTHETIC input: pipeline test
+SYN00172,Rawalpindi,Hotel,6600.0,0,True,SYNTHETIC input: pipeline test
+SYN00017,Rawalpindi,Cafe,970.0,1,True,SYNTHETIC input: pipeline test
+SYN00049,Peshawar,Fast Food,800.0,1,True,SYNTHETIC input: pipeline test
+SYN00694,Lahore,Hotel,23000.0,0,True,SYNTHETIC input: pipeline test
+SYN00657,Hunza,Cafe,1280.0,1,True,SYNTHETIC input: pipeline test
+SYN00004,Peshawar,Wedding Hall,2620.0,1,True,SYNTHETIC input: pipeline test
+SYN00498,Faisalabad,Cafe,1520.0,1,True,SYNTHETIC input: pipeline test
+SYN00435,Karachi,Glamping,9000.0,0,True,SYNTHETIC input: pipeline test
+SYN00317,Islamabad,Fast Food,500.0,1,True,SYNTHETIC input: pipeline test
+SYN00661,Lahore,Fast Food,670.0,1,True,SYNTHETIC input: pipeline test
+SYN00284,Lahore,Restaurant,1410.0,1,True,SYNTHETIC input: pipeline test
+SYN00097,Islamabad,Hotel,10600.0,0,True,SYNTHETIC input: pipeline test
+SYN00286,Islamabad,Wedding Hall,2940.0,1,True,SYNTHETIC input: pipeline test
+SYN00226,Skardu,Resort,18200.0,0,True,SYNTHETIC input: pipeline test
+SYN00680,Islamabad,Restaurant,1560.0,1,True,SYNTHETIC input: pipeline test
+SYN00264,Karachi,Hotel,9700.0,0,True,SYNTHETIC input: pipeline test
+SYN00051,Lahore,Resort,22400.0,0,True,SYNTHETIC input: pipeline test
+SYN00365,Faisalabad,Restaurant,1630.0,1,True,SYNTHETIC input: pipeline test
+SYN00230,Karachi,Fast Food,1040.0,1,True,SYNTHETIC input: pipeline test
+SYN00038,Islamabad,Restaurant,910.0,1,True,SYNTHETIC input: pipeline test
+SYN00158,Faisalabad,Wedding Hall,1500.0,1,True,SYNTHETIC input: pipeline test
+SYN00689,Murree,Wedding Hall,2100.0,1,True,SYNTHETIC input: pipeline test
+SYN00375,Karachi,Cloud Kitchen,900.0,1,True,SYNTHETIC input: pipeline test
+SYN00371,Murree,Wedding Hall,940.0,1,True,SYNTHETIC input: pipeline test
+SYN00176,Karachi,Wedding Hall,2270.0,1,True,SYNTHETIC input: pipeline test
+SYN00609,Peshawar,Hotel,16900.0,0,True,SYNTHETIC input: pipeline test
+SYN00571,Lahore,Glamping,7200.0,0,True,SYNTHETIC input: pipeline test
+SYN00529,Murree,Wedding Hall,2110.0,1,True,SYNTHETIC input: pipeline test
+SYN00195,Karachi,Fast Food,980.0,1,True,SYNTHETIC input: pipeline test
+SYN00611,Rawalpindi,Restaurant,2490.0,1,True,SYNTHETIC input: pipeline test
+SYN00619,Karachi,Fast Food,860.0,1,True,SYNTHETIC input: pipeline test
+SYN00448,Faisalabad,Cloud Kitchen,920.0,1,True,SYNTHETIC input: pipeline test
+SYN00469,Karachi,Cloud Kitchen,1660.0,1,True,SYNTHETIC input: pipeline test
+SYN00594,Faisalabad,Restaurant,1540.0,1,True,SYNTHETIC input: pipeline test
+SYN00693,Lahore,Hotel,15600.0,0,True,SYNTHETIC input: pipeline test
+SYN00598,Faisalabad,Guest House,3900.0,0,True,SYNTHETIC input: pipeline test
+SYN00617,Murree,Cafe,2040.0,1,True,SYNTHETIC input: pipeline test
+SYN00068,Lahore,Hotel,8700.0,0,True,SYNTHETIC input: pipeline test
+SYN00465,Rawalpindi,Guest House,6900.0,0,True,SYNTHETIC input: pipeline test
+SYN00169,Lahore,Hotel,18500.0,0,True,SYNTHETIC input: pipeline test
+SYN00471,Islamabad,Restaurant,2440.0,1,True,SYNTHETIC input: pipeline test
+SYN00163,Unknown,Fast Food,460.0,1,True,SYNTHETIC input: pipeline test
+SYN00310,Karachi,Restaurant,2040.0,1,True,SYNTHETIC input: pipeline test
+SYN00194,Hunza,Hotel,11300.0,0,True,SYNTHETIC input: pipeline test
+SYN00504,Rawalpindi,Fast Food,810.0,1,True,SYNTHETIC input: pipeline test
+SYN00366,Islamabad,Glamping,8900.0,0,True,SYNTHETIC input: pipeline test
+SYN00384,Islamabad,Cloud Kitchen,1600.0,1,True,SYNTHETIC input: pipeline test
+SYN00153,Karachi,Cloud Kitchen,960.0,1,True,SYNTHETIC input: pipeline test
+SYN00474,Karachi,Fast Food,810.0,1,True,SYNTHETIC input: pipeline test
+SYN00487,Islamabad,Restaurant,2270.0,1,True,SYNTHETIC input: pipeline test
+SYN00227,Karachi,Guest House,4300.0,0,True,SYNTHETIC input: pipeline test
+SYN00481,Islamabad,Fast Food,690.0,1,True,SYNTHETIC input: pipeline test
+SYN00573,Islamabad,Restaurant,1850.0,1,True,SYNTHETIC input: pipeline test
+SYN00104,Swat,Cafe,1260.0,1,True,SYNTHETIC input: pipeline test
+SYN00422,Karachi,Hotel,9000.0,0,True,SYNTHETIC input: pipeline test
+SYN00420,Skardu,Wedding Hall,1200.0,1,True,SYNTHETIC input: pipeline test
+SYN00560,Islamabad,Glamping,14000.0,0,True,SYNTHETIC input: pipeline test
+SYN00543,Hunza,Restaurant,2920.0,1,True,SYNTHETIC input: pipeline test
+SYN00075,Karachi,Hotel,15900.0,0,True,SYNTHETIC input: pipeline test
+SYN00116,Hunza,Wedding Hall,2020.0,1,True,SYNTHETIC input: pipeline test
+SYN00408,Hunza,Restaurant,2720.0,1,True,SYNTHETIC input: pipeline test
+SYN00692,Skardu,Cloud Kitchen,520.0,1,True,SYNTHETIC input: pipeline test
+SYN00120,Faisalabad,Resort,22300.0,0,True,SYNTHETIC input: pipeline test
+SYN00054,Faisalabad,Restaurant,2190.0,1,True,SYNTHETIC input: pipeline test
+SYN00152,Skardu,Guest House,8000.0,0,True,SYNTHETIC input: pipeline test
+SYN00404,Karachi,Cloud Kitchen,1210.0,1,True,SYNTHETIC input: pipeline test
+SYN00676,Islamabad,Hotel,13900.0,0,True,SYNTHETIC input: pipeline test
+SYN00208,Peshawar,Hotel,22100.0,0,True,SYNTHETIC input: pipeline test
+SYN00482,Lahore,Hotel,9800.0,0,True,SYNTHETIC input: pipeline test
+SYN00514,Lahore,Restaurant,1900.0,1,True,SYNTHETIC input: pipeline test
+SYN00697,Murree,Cafe,1140.0,1,True,SYNTHETIC input: pipeline test
+SYN00009,Karachi,Restaurant,2010.0,1,True,SYNTHETIC input: pipeline test
+SYN00037,Karachi,Guest House,6300.0,0,True,SYNTHETIC input: pipeline test
+SYN00453,Peshawar,Hotel,17300.0,0,True,SYNTHETIC input: pipeline test
+SYN00140,Karachi,Restaurant,1350.0,1,True,SYNTHETIC input: pipeline test
+SYN00254,Lahore,Guest House,4600.0,0,True,SYNTHETIC input: pipeline test
+SYN00304,Rawalpindi,Guest House,7400.0,0,True,SYNTHETIC input: pipeline test
+SYN00539,Karachi,Guest House,3200.0,0,True,SYNTHETIC input: pipeline test
+SYN00542,Rawalpindi,Restaurant,2490.0,1,True,SYNTHETIC input: pipeline test
+SYN00369,Lahore,Hotel,9900.0,0,True,SYNTHETIC input: pipeline test
+SYN00060,Karachi,Restaurant,720.0,1,True,SYNTHETIC input: pipeline test
+SYN00112,Lahore,Hotel,15400.0,0,True,SYNTHETIC input: pipeline test
+SYN00516,Karachi,Cafe,1100.0,1,True,SYNTHETIC input: pipeline test
+SYN00524,Faisalabad,Cafe,1120.0,1,True,SYNTHETIC input: pipeline test
+SYN00639,Murree,Wedding Hall,1460.0,1,True,SYNTHETIC input: pipeline test
+SYN00263,Lahore,Hotel,14200.0,0,True,SYNTHETIC input: pipeline test
+SYN00604,Peshawar,Resort,13500.0,0,True,SYNTHETIC input: pipeline test
+SYN00298,Murree,Hotel,10500.0,0,True,SYNTHETIC input: pipeline test
+SYN00478,Faisalabad,Restaurant,2150.0,1,True,SYNTHETIC input: pipeline test
+SYN00415,Karachi,Glamping,10100.0,0,True,SYNTHETIC input: pipeline test
+SYN00151,Hunza,Guest House,8100.0,0,True,SYNTHETIC input: pipeline test
+SYN00434,Hunza,Fast Food,680.0,1,True,SYNTHETIC input: pipeline test
+SYN00569,Islamabad,Restaurant,1300.0,1,True,SYNTHETIC input: pipeline test
+SYN00441,Hunza,Restaurant,1150.0,1,True,SYNTHETIC input: pipeline test
+SYN00683,Karachi,Cafe,1000.0,1,True,SYNTHETIC input: pipeline test
+SYN00267,Lahore,Glamping,8200.0,0,True,SYNTHETIC input: pipeline test
+SYN00625,Swat,Restaurant,1600.0,1,True,SYNTHETIC input: pipeline test
+SYN00360,Faisalabad,Fast Food,660.0,1,True,SYNTHETIC input: pipeline test
+SYN00637,Peshawar,Guest House,9000.0,0,True,SYNTHETIC input: pipeline test
+SYN00039,Lahore,Restaurant,1180.0,1,True,SYNTHETIC input: pipeline test
+SYN00128,Karachi,Guest House,5400.0,0,True,SYNTHETIC input: pipeline test
+SYN00424,Karachi,Guest House,4800.0,0,True,SYNTHETIC input: pipeline test
+SYN00417,Karachi,Hotel,18100.0,0,True,SYNTHETIC input: pipeline test
+SYN00489,Rawalpindi,Hotel,8900.0,0,True,SYNTHETIC input: pipeline test
+SYN00308,Faisalabad,Restaurant,1800.0,1,True,SYNTHETIC input: pipeline test
+SYN00199,Lahore,Guest House,4900.0,0,True,SYNTHETIC input: pipeline test
+SYN00352,Karachi,Hotel,12000.0,0,True,SYNTHETIC input: pipeline test
+SYN00148,Rawalpindi,Fast Food,540.0,1,True,SYNTHETIC input: pipeline test
+SYN00147,Lahore,Restaurant,1070.0,1,True,SYNTHETIC input: pipeline test
+SYN00582,Rawalpindi,Restaurant,1750.0,1,True,SYNTHETIC input: pipeline test
+SYN00665,Lahore,Restaurant,1300.0,1,True,SYNTHETIC input: pipeline test
+SYN00538,Karachi,Restaurant,1550.0,1,True,SYNTHETIC input: pipeline test
+SYN00349,Faisalabad,Cloud Kitchen,990.0,1,True,SYNTHETIC input: pipeline test
+SYN00326,Faisalabad,Restaurant,1280.0,1,True,SYNTHETIC input: pipeline test
+SYN00187,Islamabad,Restaurant,2410.0,1,True,SYNTHETIC input: pipeline test
+SYN00124,Islamabad,Fast Food,1330.0,1,True,SYNTHETIC input: pipeline test
+SYN00610,Islamabad,Wedding Hall,1070.0,1,True,SYNTHETIC input: pipeline test
+SYN00144,Rawalpindi,Restaurant,2400.0,1,True,SYNTHETIC input: pipeline test
+SYN00198,Hunza,Guest House,4500.0,0,True,SYNTHETIC input: pipeline test
+SYN00280,Hunza,Guest House,3000.0,0,True,SYNTHETIC input: pipeline test
+SYN00294,Karachi,Guest House,5200.0,0,True,SYNTHETIC input: pipeline test
+SYN00401,Lahore,Hotel,9900.0,0,True,SYNTHETIC input: pipeline test
+SYN00123,Karachi,Resort,31300.0,0,True,SYNTHETIC input: pipeline test
+SYN00184,Lahore,Restaurant,1910.0,1,True,SYNTHETIC input: pipeline test
+SYN00203,Rawalpindi,Hotel,18100.0,0,True,SYNTHETIC input: pipeline test
+SYN00439,Murree,Hotel,11600.0,0,True,SYNTHETIC input: pipeline test
+SYN00247,Faisalabad,Fast Food,1190.0,1,True,SYNTHETIC input: pipeline test
+SYN00416,Lahore,Hotel,10100.0,0,True,SYNTHETIC input: pipeline test
+SYN00636,Karachi,Cloud Kitchen,750.0,1,True,SYNTHETIC input: pipeline test
+SYN00130,Unknown,Resort,15800.0,0,True,SYNTHETIC input: pipeline test
+SYN00403,Murree,Fast Food,600.0,1,True,SYNTHETIC input: pipeline test
+SYN00577,Skardu,Guest House,5200.0,0,True,SYNTHETIC input: pipeline test
+SYN00220,Islamabad,Cafe,1440.0,1,True,SYNTHETIC input: pipeline test
+SYN00652,Skardu,Cloud Kitchen,1030.0,1,True,SYNTHETIC input: pipeline test
+SYN00545,Karachi,Restaurant,1530.0,1,True,SYNTHETIC input: pipeline test
+SYN00655,Hunza,Wedding Hall,960.0,1,True,SYNTHETIC input: pipeline test
+SYN00552,Karachi,Hotel,15700.0,0,True,SYNTHETIC input: pipeline test
+SYN00387,Peshawar,Fast Food,940.0,1,True,SYNTHETIC input: pipeline test
+SYN00695,Skardu,Cloud Kitchen,1510.0,1,True,SYNTHETIC input: pipeline test
+SYN00510,Karachi,Restaurant,1270.0,1,True,SYNTHETIC input: pipeline test
+SYN00268,Karachi,Guest House,9900.0,0,True,SYNTHETIC input: pipeline test
+SYN00442,Karachi,Fast Food,800.0,1,True,SYNTHETIC input: pipeline test
+SYN00497,Islamabad,Guest House,18400.0,0,True,SYNTHETIC input: pipeline test
+SYN00113,Lahore,Glamping,7500.0,0,True,SYNTHETIC input: pipeline test
+SYN00233,Swat,Restaurant,1490.0,1,True,SYNTHETIC input: pipeline test
+SYN00624,Islamabad,Fast Food,850.0,1,True,SYNTHETIC input: pipeline test
+SYN00374,Lahore,Wedding Hall,1490.0,1,True,SYNTHETIC input: pipeline test
+SYN00234,Faisalabad,Fast Food,970.0,1,True,SYNTHETIC input: pipeline test
+SYN00650,Karachi,Hotel,14700.0,0,True,SYNTHETIC input: pipeline test
+SYN00318,Peshawar,Cloud Kitchen,960.0,1,True,SYNTHETIC input: pipeline test
+SYN00411,Faisalabad,Guest House,4400.0,0,True,SYNTHETIC input: pipeline test
+SYN00641,Peshawar,Hotel,8400.0,0,True,SYNTHETIC input: pipeline test
+SYN00359,Islamabad,Cafe,1300.0,1,True,SYNTHETIC input: pipeline test
+SYN00259,Karachi,Restaurant,1650.0,1,True,SYNTHETIC input: pipeline test
+SYN00283,Lahore,Fast Food,870.0,1,True,SYNTHETIC input: pipeline test
+SYN00377,Skardu,Cafe,1350.0,1,True,SYNTHETIC input: pipeline test
+SYN00385,Islamabad,Glamping,9300.0,0,True,SYNTHETIC input: pipeline test
+SYN00225,Lahore,Guest House,5400.0,0,True,SYNTHETIC input: pipeline test
+SYN00681,Karachi,Restaurant,1410.0,1,True,SYNTHETIC input: pipeline test
+SYN00586,Faisalabad,Wedding Hall,2630.0,1,True,SYNTHETIC input: pipeline test
+SYN00473,Karachi,Resort,23200.0,0,True,SYNTHETIC input: pipeline test
+SYN00348,Lahore,Fast Food,530.0,1,True,SYNTHETIC input: pipeline test
+SYN00506,Murree,Hotel,24700.0,0,True,SYNTHETIC input: pipeline test
+SYN00663,Lahore,Cafe,880.0,1,True,SYNTHETIC input: pipeline test
+SYN00646,Hunza,Cafe,910.0,1,True,SYNTHETIC input: pipeline test
+SYN00612,Faisalabad,Wedding Hall,1850.0,1,True,SYNTHETIC input: pipeline test
+SYN00605,Swat,Cloud Kitchen,1070.0,1,True,SYNTHETIC input: pipeline test
+SYN00557,Lahore,Fast Food,1160.0,1,True,SYNTHETIC input: pipeline test
+SYN00086,Karachi,Restaurant,1410.0,1,True,SYNTHETIC input: pipeline test
+SYN00243,Lahore,Guest House,10000.0,0,True,SYNTHETIC input: pipeline test
+SYN00160,Murree,Restaurant,2140.0,1,True,SYNTHETIC input: pipeline test
+SYN00525,Karachi,Guest House,6300.0,0,True,SYNTHETIC input: pipeline test
+SYN00036,Lahore,Fast Food,680.0,1,True,SYNTHETIC input: pipeline test
+SYN00541,Swat,Cloud Kitchen,860.0,1,True,SYNTHETIC input: pipeline test
+SYN00171,Lahore,Fast Food,770.0,1,True,SYNTHETIC input: pipeline test
+SYN00614,Swat,Hotel,18300.0,0,True,SYNTHETIC input: pipeline test
+SYN00606,Murree,Wedding Hall,1890.0,1,True,SYNTHETIC input: pipeline test
+SYN00675,Faisalabad,Glamping,6400.0,0,True,SYNTHETIC input: pipeline test
+SYN00096,Faisalabad,Restaurant,2200.0,1,True,SYNTHETIC input: pipeline test
+SYN00564,Faisalabad,Wedding Hall,2190.0,1,True,SYNTHETIC input: pipeline test
+SYN00241,Hunza,Resort,24500.0,0,True,SYNTHETIC input: pipeline test
+SYN00575,Hunza,Hotel,12100.0,0,True,SYNTHETIC input: pipeline test
+SYN00461,Rawalpindi,Hotel,12200.0,0,True,SYNTHETIC input: pipeline test
+SYN00554,Skardu,Cafe,1260.0,1,True,SYNTHETIC input: pipeline test
+SYN00629,Rawalpindi,Resort,24800.0,0,True,SYNTHETIC input: pipeline test
+SYN00207,Karachi,Restaurant,1010.0,1,True,SYNTHETIC input: pipeline test
+SYN00393,Rawalpindi,Resort,18500.0,0,True,SYNTHETIC input: pipeline test
+SYN00398,Unknown,Cloud Kitchen,1360.0,1,True,SYNTHETIC input: pipeline test
+SYN00607,Hunza,Cafe,970.0,1,True,SYNTHETIC input: pipeline test
+SYN00218,Karachi,Hotel,12700.0,0,True,SYNTHETIC input: pipeline test
+SYN00005,Karachi,Resort,18000.0,0,True,SYNTHETIC input: pipeline test
+SYN00640,Hunza,Restaurant,1590.0,1,True,SYNTHETIC input: pipeline test
+SYN00547,Islamabad,Cafe,1050.0,1,True,SYNTHETIC input: pipeline test
+SYN00099,Karachi,Fast Food,800.0,1,True,SYNTHETIC input: pipeline test
+SYN00574,Murree,Cafe,1120.0,1,True,SYNTHETIC input: pipeline test
+SYN00407,Lahore,Hotel,13100.0,0,True,SYNTHETIC input: pipeline test
+SYN00503,Skardu,Cloud Kitchen,450.0,1,True,SYNTHETIC input: pipeline test
+SYN00048,Lahore,Restaurant,1590.0,1,True,SYNTHETIC input: pipeline test
+SYN00033,Lahore,Hotel,11000.0,0,True,SYNTHETIC input: pipeline test
+SYN00201,Murree,Restaurant,2430.0,1,True,SYNTHETIC input: pipeline test
+SYN00135,Faisalabad,Fast Food,1020.0,1,True,SYNTHETIC input: pipeline test
+SYN00028,Karachi,Hotel,10700.0,0,True,SYNTHETIC input: pipeline test
+SYN00631,Skardu,Fast Food,700.0,1,True,SYNTHETIC input: pipeline test
+SYN00231,Karachi,Resort,36400.0,0,True,SYNTHETIC input: pipeline test
+SYN00490,Rawalpindi,Cafe,1520.0,1,True,SYNTHETIC input: pipeline test
+SYN00379,Islamabad,Cafe,1020.0,1,True,SYNTHETIC input: pipeline test
+SYN00289,Rawalpindi,Restaurant,1570.0,1,True,SYNTHETIC input: pipeline test
+SYN00419,Lahore,Resort,19700.0,0,True,SYNTHETIC input: pipeline test
+SYN00392,Karachi,Cafe,970.0,1,True,SYNTHETIC input: pipeline test
+SYN00593,Lahore,Cafe,1060.0,1,True,SYNTHETIC input: pipeline test
+SYN00499,Islamabad,Resort,16600.0,0,True,SYNTHETIC input: pipeline test
+SYN00139,Murree,Restaurant,1960.0,1,True,SYNTHETIC input: pipeline test
+SYN00063,Rawalpindi,Hotel,6500.0,0,True,SYNTHETIC input: pipeline test
+SYN00472,Islamabad,Fast Food,740.0,1,True,SYNTHETIC input: pipeline test
+SYN00129,Karachi,Wedding Hall,800.0,1,True,SYNTHETIC input: pipeline test
+SYN00698,Faisalabad,Wedding Hall,2010.0,1,True,SYNTHETIC input: pipeline test
+SYN00521,Hunza,Hotel,13700.0,0,True,SYNTHETIC input: pipeline test
+SYN00065,Faisalabad,Wedding Hall,1240.0,1,True,SYNTHETIC input: pipeline test
+SYN00015,Islamabad,Fast Food,570.0,1,True,SYNTHETIC input: pipeline test
+SYN00157,Lahore,Fast Food,800.0,1,True,SYNTHETIC input: pipeline test
+SYN00041,Islamabad,Hotel,14600.0,0,True,SYNTHETIC input: pipeline test
+SYN00493,Faisalabad,Wedding Hall,1430.0,1,True,SYNTHETIC input: pipeline test
+SYN00380,Peshawar,Restaurant,3430.0,1,True,SYNTHETIC input: pipeline test
+SYN00188,Karachi,Hotel,17200.0,0,True,SYNTHETIC input: pipeline test
+SYN00217,Karachi,Hotel,12700.0,0,True,SYNTHETIC input: pipeline test
+SYN00053,Murree,Resort,17600.0,0,True,SYNTHETIC input: pipeline test
+SYN00338,Peshawar,Restaurant,1830.0,1,True,SYNTHETIC input: pipeline test
+SYN00296,Skardu,Restaurant,2120.0,1,True,SYNTHETIC input: pipeline test
+SYN00252,Hunza,Resort,24200.0,0,True,SYNTHETIC input: pipeline test
+SYN00462,Karachi,Cafe,1040.0,1,True,SYNTHETIC input: pipeline test
+SYN00456,Lahore,Hotel,15000.0,0,True,SYNTHETIC input: pipeline test
+SYN00131_dup,Karachi,Cafe,1170.0,1,True,SYNTHETIC input: pipeline test
+SYN00270,Karachi,Guest House,5300.0,0,True,SYNTHETIC input: pipeline test
+SYN00202,Swat,Resort,27300.0,0,True,SYNTHETIC input: pipeline test
+SYN00162,Skardu,Fast Food,970.0,1,True,SYNTHETIC input: pipeline test
+SYN00556,Lahore,Cloud Kitchen,970.0,1,True,SYNTHETIC input: pipeline test
+SYN00402,Skardu,Restaurant,1770.0,1,True,SYNTHETIC input: pipeline test
+SYN00477,Islamabad,Restaurant,2130.0,1,True,SYNTHETIC input: pipeline test
+SYN00106,Peshawar,Guest House,5600.0,0,True,SYNTHETIC input: pipeline test
+SYN00566,Peshawar,Cloud Kitchen,1050.0,1,True,SYNTHETIC input: pipeline test
+SYN00390,Hunza,Restaurant,2170.0,1,True,SYNTHETIC input: pipeline test
+SYN00002,Islamabad,Restaurant,1900.0,1,True,SYNTHETIC input: pipeline test
+SYN00670,Islamabad,Restaurant,1600.0,1,True,SYNTHETIC input: pipeline test
+SYN00562,Lahore,Restaurant,1780.0,1,True,SYNTHETIC input: pipeline test
+SYN00081,Faisalabad,Resort,23700.0,0,True,SYNTHETIC input: pipeline test
+SYN00206,Lahore,Cafe,1350.0,1,True,SYNTHETIC input: pipeline test
+SYN00035,Islamabad,Hotel,21500.0,0,True,SYNTHETIC input: pipeline test
+SYN00509,Islamabad,Resort,32300.0,0,True,SYNTHETIC input: pipeline test
+SYN00428,Hunza,Fast Food,600.0,1,True,SYNTHETIC input: pipeline test
+SYN00455,Karachi,Cafe,1950.0,1,True,SYNTHETIC input: pipeline test
+SYN00367,Murree,Restaurant,1310.0,1,True,SYNTHETIC input: pipeline test
+SYN00092,Peshawar,Restaurant,3070.0,1,True,SYNTHETIC input: pipeline test
+SYN00340,Skardu,Hotel,8900.0,0,True,SYNTHETIC input: pipeline test
+SYN00565,Faisalabad,Cafe,1050.0,1,True,SYNTHETIC input: pipeline test
+SYN00346,Murree,Restaurant,2280.0,1,True,SYNTHETIC input: pipeline test
+SYN00242,Murree,Cloud Kitchen,1260.0,1,True,SYNTHETIC input: pipeline test
+SYN00014,Hunza,Wedding Hall,990.0,1,True,SYNTHETIC input: pipeline test
+SYN00316,Lahore,Guest House,2500.0,0,True,SYNTHETIC input: pipeline test
+SYN00601,Islamabad,Guest House,4600.0,0,True,SYNTHETIC input: pipeline test
+SYN00388,Swat,Fast Food,740.0,1,True,SYNTHETIC input: pipeline test
+SYN00274,Faisalabad,Wedding Hall,1040.0,1,True,SYNTHETIC input: pipeline test
+SYN00167,Hunza,Cloud Kitchen,1110.0,1,True,SYNTHETIC input: pipeline test
+SYN00485,Karachi,Guest House,5900.0,0,True,SYNTHETIC input: pipeline test
+SYN00505,Rawalpindi,Hotel,13300.0,0,True,SYNTHETIC input: pipeline test
+SYN00244,Rawalpindi,Restaurant,1510.0,1,True,SYNTHETIC input: pipeline test
+SYN00567,Murree,Guest House,9200.0,0,True,SYNTHETIC input: pipeline test
+SYN00563,Hunza,Restaurant,1840.0,1,True,SYNTHETIC input: pipeline test
+SYN00190,Lahore,Fast Food,620.0,1,True,SYNTHETIC input: pipeline test
+SYN00476,Lahore,Fast Food,1120.0,1,True,SYNTHETIC input: pipeline test
+SYN00682,Lahore,Hotel,13900.0,0,True,SYNTHETIC input: pipeline test
+SYN00511,Karachi,Fast Food,1480.0,1,True,SYNTHETIC input: pipeline test
+SYN00059,Karachi,Hotel,14200.0,0,True,SYNTHETIC input: pipeline test
+SYN00475,Lahore,Restaurant,2190.0,1,True,SYNTHETIC input: pipeline test
+SYN00561,Karachi,Hotel,9400.0,0,True,SYNTHETIC input: pipeline test
+SYN00253,Islamabad,Resort,34500.0,0,True,SYNTHETIC input: pipeline test
+SYN00022,Islamabad,Restaurant,1280.0,1,True,SYNTHETIC input: pipeline test
+SYN00314,Islamabad,Glamping,7600.0,0,True,SYNTHETIC input: pipeline test
+SYN00460,Faisalabad,Fast Food,750.0,1,True,SYNTHETIC input: pipeline test
+SYN00161,Karachi,Fast Food,1230.0,1,True,SYNTHETIC input: pipeline test
+SYN00277,Lahore,Restaurant,2030.0,1,True,SYNTHETIC input: pipeline test
+SYN00192,Lahore,Glamping,14000.0,0,True,SYNTHETIC input: pipeline test
+SYN00386,Swat,Fast Food,520.0,1,True,SYNTHETIC input: pipeline test
+SYN00414,Skardu,Wedding Hall,3690.0,1,True,SYNTHETIC input: pipeline test
+SYN00492,Unknown,Restaurant,3010.0,1,True,SYNTHETIC input: pipeline test
+SYN00344,Faisalabad,Fast Food,1100.0,1,True,SYNTHETIC input: pipeline test
+SYN00309,Lahore,Fast Food,1150.0,1,True,SYNTHETIC input: pipeline test
+SYN00662,Skardu,Restaurant,2320.0,1,True,SYNTHETIC input: pipeline test
+SYN00664,Karachi,Hotel,15800.0,0,True,SYNTHETIC input: pipeline test
+SYN00100,Swat,Fast Food,910.0,1,True,SYNTHETIC input: pipeline test
+SYN00373,Islamabad,Restaurant,1790.0,1,True,SYNTHETIC input: pipeline test
+SYN00088,Islamabad,Restaurant,2080.0,1,True,SYNTHETIC input: pipeline test
+SYN00459,Murree,Restaurant,1450.0,1,True,SYNTHETIC input: pipeline test
+SYN00331,Peshawar,Cafe,1800.0,1,True,SYNTHETIC input: pipeline test
+SYN00215,Peshawar,Glamping,6500.0,0,True,SYNTHETIC input: pipeline test
+SYN00467,Faisalabad,Cloud Kitchen,910.0,1,True,SYNTHETIC input: pipeline test
+SYN00122,Faisalabad,Cafe,950.0,1,True,SYNTHETIC input: pipeline test
+SYN00615,Lahore,Hotel,14400.0,0,True,SYNTHETIC input: pipeline test
+SYN00021,Murree,Restaurant,1610.0,1,True,SYNTHETIC input: pipeline test
+SYN00072,Islamabad,Cafe,1420.0,1,True,SYNTHETIC input: pipeline test
+SYN00107,Islamabad,Fast Food,840.0,1,True,SYNTHETIC input: pipeline test
+SYN00271,Karachi,Resort,39100.0,0,True,SYNTHETIC input: pipeline test
+SYN00436,Lahore,Restaurant,2850.0,1,True,SYNTHETIC input: pipeline test
+SYN00103,Lahore,Wedding Hall,2930.0,1,True,SYNTHETIC input: pipeline test

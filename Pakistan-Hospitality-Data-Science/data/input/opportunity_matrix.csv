@@ -1,0 +1,91 @@
+city,category,composite_score,demand,competition,cost,revenue,op_risk,seasonality,data_confidence
+Karachi,Hotel,2.97,4.3,2.0,1.0,4.0,1.7,4.0,3.0
+Lahore,Hotel,3.12,4.5,2.0,1.0,4.0,1.8,4.0,4.0
+Islamabad,Hotel,2.96,4.3,2.0,1.0,4.0,1.8,4.0,2.835
+Rawalpindi,Hotel,2.82,4.0,2.0,1.0,4.0,1.8,4.0,2.0
+Faisalabad,Hotel,2.82,4.0,2.0,1.0,4.0,1.8,4.0,2.0
+Peshawar,Hotel,2.66,3.8,2.0,1.0,4.0,1.0,4.0,2.0
+Murree,Hotel,2.76,4.2,2.0,1.0,4.0,1.7,3.0,2.165
+Hunza,Hotel,2.78,4.2,2.0,1.0,4.0,1.7,2.5,2.835
+Skardu,Hotel,2.76,4.2,2.0,1.0,4.0,1.7,2.5,2.665
+Swat,Hotel,2.56,3.8,2.0,1.0,4.0,1.0,3.0,2.0
+Karachi,Guest House,2.46,2.3,2.0,3.0,2.0,2.7,3.0,2.5
+Lahore,Guest House,2.62,2.5,2.0,3.0,2.0,2.8,3.0,3.5
+Islamabad,Guest House,2.46,2.3,2.0,3.0,2.0,2.8,3.0,2.335
+Rawalpindi,Guest House,2.32,2.0,2.0,3.0,2.0,2.8,3.0,1.5
+Faisalabad,Guest House,2.32,2.0,2.0,3.0,2.0,2.8,3.0,1.5
+Peshawar,Guest House,2.16,1.8,2.0,3.0,2.0,2.0,3.0,1.5
+Murree,Guest House,2.26,2.2,2.0,3.0,2.0,2.7,2.0,1.665
+Hunza,Guest House,2.28,2.2,2.0,3.0,2.0,2.7,1.5,2.335
+Skardu,Guest House,2.26,2.2,2.0,3.0,2.0,2.7,1.5,2.165
+Swat,Guest House,2.06,1.8,2.0,3.0,2.0,2.0,2.0,1.5
+Karachi,Resort,2.27,1.7999999999999998,3.0,2.0,3.0,1.7,2.0,2.5
+Lahore,Resort,2.42,2.0,3.0,2.0,3.0,1.8,2.0,3.5
+Islamabad,Resort,2.26,1.7999999999999998,3.0,2.0,3.0,1.8,2.0,2.335
+Rawalpindi,Resort,2.12,1.5,3.0,2.0,3.0,1.8,2.0,1.5
+Faisalabad,Resort,2.12,1.5,3.0,2.0,3.0,1.8,2.0,1.5
+Peshawar,Resort,1.96,1.2999999999999998,3.0,2.0,3.0,1.0,2.0,1.5
+Murree,Resort,2.36,3.2,3.0,2.0,3.0,1.7,1.0,1.665
+Hunza,Resort,2.43,3.2,3.0,2.0,3.0,1.7,1.0,2.335
+Skardu,Resort,2.41,3.2,3.0,2.0,3.0,1.7,1.0,2.165
+Swat,Resort,2.16,2.8,3.0,2.0,3.0,1.0,1.0,1.5
+Karachi,Restaurant,2.81,3.3,1.0,3.0,3.0,2.7,4.0,2.0
+Lahore,Restaurant,2.97,3.5,1.0,3.0,3.0,2.8,4.0,3.0
+Islamabad,Restaurant,2.81,3.3,1.0,3.0,3.0,2.8,4.0,1.835
+Rawalpindi,Restaurant,2.67,3.0,1.0,3.0,3.0,2.8,4.0,1.0
+Faisalabad,Restaurant,2.67,3.0,1.0,3.0,3.0,2.8,4.0,1.0
+Peshawar,Restaurant,2.51,2.8,1.0,3.0,3.0,2.0,4.0,1.0
+Murree,Restaurant,2.61,3.2,1.0,3.0,3.0,2.7,3.0,1.165
+Hunza,Restaurant,2.63,3.2,1.0,3.0,3.0,2.7,2.5,1.835
+Skardu,Restaurant,2.61,3.2,1.0,3.0,3.0,2.7,2.5,1.665
+Swat,Restaurant,2.41,2.8,1.0,3.0,3.0,2.0,3.0,1.0
+Karachi,Cafe,2.87,3.3,2.0,4.0,2.0,2.7,4.0,2.0
+Lahore,Cafe,3.02,3.5,2.0,4.0,2.0,2.8,4.0,3.0
+Islamabad,Cafe,2.86,3.3,2.0,4.0,2.0,2.8,4.0,1.835
+Rawalpindi,Cafe,2.72,3.0,2.0,4.0,2.0,2.8,4.0,1.0
+Faisalabad,Cafe,2.72,3.0,2.0,4.0,2.0,2.8,4.0,1.0
+Peshawar,Cafe,2.56,2.8,2.0,4.0,2.0,2.0,4.0,1.0
+Murree,Cafe,2.66,3.2,2.0,4.0,2.0,2.7,3.0,1.165
+Hunza,Cafe,2.68,3.2,2.0,4.0,2.0,2.7,2.5,1.835
+Skardu,Cafe,2.66,3.2,2.0,4.0,2.0,2.7,2.5,1.665
+Swat,Cafe,2.46,2.8,2.0,4.0,2.0,2.0,3.0,1.0
+Karachi,Fast Food,2.81,3.3,1.0,3.0,3.0,2.7,4.0,2.0
+Lahore,Fast Food,2.97,3.5,1.0,3.0,3.0,2.8,4.0,3.0
+Islamabad,Fast Food,2.81,3.3,1.0,3.0,3.0,2.8,4.0,1.835
+Rawalpindi,Fast Food,2.67,3.0,1.0,3.0,3.0,2.8,4.0,1.0
+Faisalabad,Fast Food,2.67,3.0,1.0,3.0,3.0,2.8,4.0,1.0
+Peshawar,Fast Food,2.51,2.8,1.0,3.0,3.0,2.0,4.0,1.0
+Murree,Fast Food,2.61,3.2,1.0,3.0,3.0,2.7,3.0,1.165
+Hunza,Fast Food,2.63,3.2,1.0,3.0,3.0,2.7,2.5,1.835
+Skardu,Fast Food,2.61,3.2,1.0,3.0,3.0,2.7,2.5,1.665
+Swat,Fast Food,2.41,2.8,1.0,3.0,3.0,2.0,3.0,1.0
+Karachi,Cloud Kitchen,3.22,3.3,3.0,4.0,3.0,2.7,4.0,2.5
+Lahore,Cloud Kitchen,3.37,3.5,3.0,4.0,3.0,2.8,4.0,3.5
+Islamabad,Cloud Kitchen,3.21,3.3,3.0,4.0,3.0,2.8,4.0,2.335
+Rawalpindi,Cloud Kitchen,3.07,3.0,3.0,4.0,3.0,2.8,4.0,1.5
+Faisalabad,Cloud Kitchen,3.07,3.0,3.0,4.0,3.0,2.8,4.0,1.5
+Peshawar,Cloud Kitchen,2.91,2.8,3.0,4.0,3.0,2.0,4.0,1.5
+Murree,Cloud Kitchen,3.01,3.2,3.0,4.0,3.0,2.7,3.0,1.665
+Hunza,Cloud Kitchen,3.03,3.2,3.0,4.0,3.0,2.7,2.5,2.335
+Skardu,Cloud Kitchen,3.01,3.2,3.0,4.0,3.0,2.7,2.5,2.165
+Swat,Cloud Kitchen,2.81,2.8,3.0,4.0,3.0,2.0,3.0,1.5
+Karachi,Wedding Hall,2.52,3.3,2.0,1.0,4.0,1.7,2.0,2.5
+Lahore,Wedding Hall,2.67,3.5,2.0,1.0,4.0,1.8,2.0,3.5
+Islamabad,Wedding Hall,2.51,3.3,2.0,1.0,4.0,1.8,2.0,2.335
+Rawalpindi,Wedding Hall,2.37,3.0,2.0,1.0,4.0,1.8,2.0,1.5
+Faisalabad,Wedding Hall,2.37,3.0,2.0,1.0,4.0,1.8,2.0,1.5
+Peshawar,Wedding Hall,2.21,2.8,2.0,1.0,4.0,1.0,2.0,1.5
+Murree,Wedding Hall,2.11,2.2,2.0,1.0,4.0,1.7,1.0,1.665
+Hunza,Wedding Hall,2.18,2.2,2.0,1.0,4.0,1.7,1.0,2.335
+Skardu,Wedding Hall,2.16,2.2,2.0,1.0,4.0,1.7,1.0,2.165
+Swat,Wedding Hall,1.91,1.7999999999999998,2.0,1.0,4.0,1.0,1.0,1.5
+Karachi,Glamping,2.67,1.7999999999999998,4.0,4.0,3.0,2.7,1.0,2.0
+Lahore,Glamping,2.82,2.0,4.0,4.0,3.0,2.8,1.0,3.0
+Islamabad,Glamping,2.66,1.7999999999999998,4.0,4.0,3.0,2.8,1.0,1.835
+Rawalpindi,Glamping,2.52,1.5,4.0,4.0,3.0,2.8,1.0,1.0
+Faisalabad,Glamping,2.52,1.5,4.0,4.0,3.0,2.8,1.0,1.0
+Peshawar,Glamping,2.36,1.2999999999999998,4.0,4.0,3.0,2.0,1.0,1.0
+Murree,Glamping,2.86,3.2,4.0,4.0,3.0,2.7,1.0,1.165
+Hunza,Glamping,2.93,3.2,4.0,4.0,3.0,2.7,1.0,1.835
+Skardu,Glamping,2.91,3.2,4.0,4.0,3.0,2.7,1.0,1.665
+Swat,Glamping,2.66,2.8,4.0,4.0,3.0,2.0,1.0,1.0

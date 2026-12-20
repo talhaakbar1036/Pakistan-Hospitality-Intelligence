@@ -1,0 +1,11 @@
+city,businesses_SYNTHETIC,median_price_SYNTHETIC,mean_rating_SYNTHETIC,real_airbnb_active_listings,real_airbnb_adr,real_airbnb_adr_division,real_airbnb_occupancy,real_airbnb_revpar,real_airbnb_revpar_division,real_booking_com_listings,real_hotel_occupancy_4_5_star,real_hotel_rooms_total,real_population,real_registered_hotels,real_wedding_halls,real_wedding_sector_value
+Faisalabad,61,1440.0,4.0,,,,,,,,,,,,,
+Hunza,45,1720.0,4.04,,,,,,,,,,,80.0,,
+Islamabad,103,1850.0,3.99,860.0,57.0,,23.8,13.0,,,,,,,,
+Karachi,136,2010.0,3.98,337.0,,74.0,29.2,,21.0,,,,,,,33.0
+Lahore,103,2280.0,4.02,,,,,,,,75.0,4000.0,13000000.0,,500.0,
+Murree,66,2040.0,3.95,,,,,,,206.0,,,,,,
+Peshawar,43,1860.0,4.03,,,,,,,,,,,,,
+Rawalpindi,56,2565.0,3.99,,,,,,,,,,,,,
+Skardu,43,1500.0,4.05,,,,,,,,,,,,,
+Swat,36,1745.0,3.87,,,,,,,,,,,,,

@@ -1,0 +1,263 @@
+record_id,city,property_type,period,adr_usd,adr_pkr,occupancy_pct,rating,source_id,observation_type,is_synthetic,price_outlier_flag
+HPR00001,Lahore,Key hotel developments (comparable set),2017,50.0,,70.0,,S4,Observed,False,False
+HPR00002,Lahore,Key hotel developments (comparable set),2018,46.0,,68.0,,S4,Observed,False,False
+HPR00003,Lahore,Key hotel developments (comparable set),2019,47.0,,58.0,,S4,Observed,False,False
+HPR00004,Lahore,Key hotel developments (comparable set),2020,38.0,,40.0,,S4,Observed,False,False
+HPR00005,Lahore,Key hotel developments (comparable set),2021,36.0,,38.0,,S4,Observed,False,False
+HPR00006,Lahore,Key hotel developments (comparable set),2022,46.0,,54.0,,S4,Observed,False,False
+HPR00007,Lahore,Key hotel developments (comparable set),2023,64.0,,57.0,,S4,Observed,False,False
+HPR00008,Lahore,Key hotel developments (comparable set),FY2024,91.0,,64.0,,S4,Observed,False,False
+HPR00009,Karachi,Airbnb short-term rental,Aug 2025-Jul 2026,74.0,,26.9,,S6,Proxy,False,False
+HPR00010,Islamabad,Airbnb short-term rental,Aug 2025-Jul 2026,57.0,,23.8,,S6,Proxy,False,False
+HPR00011,Pakistan (all ranked markets),Airbnb short-term rental,Aug 2025-Jul 2026,52.0,,23.4,,S6,Proxy,False,False
+HPR00012,Rawalpindi,Hotel,2026-11,,13500.0,,3.5,SYN,Synthetic,True,False
+HPR00013,Lahore,Resort,2026-11,,25700.0,,3.9,SYN,Synthetic,True,False
+HPR00014,Islamabad,Guest House,2026-11,,10700.0,,3.9,SYN,Synthetic,True,False
+HPR00015,Rawalpindi,Hotel,2026-11,,12600.0,,3.7,SYN,Synthetic,True,False
+HPR00016,Lahore,Hotel,2026-11,,10200.0,,2.3,SYN,Synthetic,True,False
+HPR00017,Lahore,Glamping,2026-11,,5100.0,,3.4,SYN,Synthetic,True,False
+HPR00018,Karachi,Guest House,2026-11,,4100.0,,2.9,SYN,Synthetic,True,False
+HPR00019,Karachi,Glamping,2026-11,,12500.0,,3.6,SYN,Synthetic,True,False
+HPR00020,Karachi,Resort,2026-11,,18500.0,,3.4,SYN,Synthetic,True,False
+HPR00021,Karachi,Hotel,2026-11,,7200.0,,4.2,SYN,Synthetic,True,False
+HPR00022,Rawalpindi,Resort,2026-11,,30600.0,,4.1,SYN,Synthetic,True,False
+HPR00023,Faisalabad,Glamping,2026-11,,6900.0,,3.9,SYN,Synthetic,True,False
+HPR00024,Rawalpindi,Hotel,2026-11,,15300.0,,4.9,SYN,Synthetic,True,False
+HPR00025,Faisalabad,Guest House,2026-11,,6900.0,,2.7,SYN,Synthetic,True,False
+HPR00026,Karachi,Glamping,2026-11,,11300.0,,4.8,SYN,Synthetic,True,False
+HPR00027,Skardu,Glamping,2026-11,,11400.0,,4.5,SYN,Synthetic,True,False
+HPR00028,Lahore,Hotel,2026-11,,6100.0,,,SYN,Synthetic,True,False
+HPR00029,Murree,Hotel,2026-11,,7500.0,,5.0,SYN,Synthetic,True,False
+HPR00030,Karachi,Guest House,2026-11,,5700.0,,4.2,SYN,Synthetic,True,False
+HPR00031,Islamabad,Glamping,2026-11,,122400.0,,5.0,SYN,Synthetic,True,True
+HPR00032,Skardu,Glamping,2026-11,,6900.0,,4.7,SYN,Synthetic,True,False
+HPR00033,Swat,Guest House,2026-11,,10400.0,,4.6,SYN,Synthetic,True,False
+HPR00034,Murree,Guest House,2026-11,,6300.0,,4.6,SYN,Synthetic,True,False
+HPR00035,Karachi,Resort,2026-11,,25100.0,,3.9,SYN,Synthetic,True,False
+HPR00036,,Resort,2026-11,,26900.0,,3.4,SYN,Synthetic,True,False
+HPR00037,Swat,Hotel,2026-11,,16000.0,,3.8,SYN,Synthetic,True,False
+HPR00038,Karachi,Glamping,2026-11,,6600.0,,3.1,SYN,Synthetic,True,False
+HPR00039,Peshawar,Resort,2026-11,,32200.0,,3.5,SYN,Synthetic,True,False
+HPR00040,,Resort,2026-11,,28900.0,,4.3,SYN,Synthetic,True,False
+HPR00041,Lahore,Hotel,2026-11,,11000.0,,4.9,SYN,Synthetic,True,False
+HPR00042,Murree,Guest House,2026-11,,9900.0,,2.9,SYN,Synthetic,True,False
+HPR00043,Islamabad,Guest House,2026-11,,4500.0,,3.9,SYN,Synthetic,True,False
+HPR00044,Hunza,Guest House,2026-11,,9300.0,,3.9,SYN,Synthetic,True,False
+HPR00045,Murree,Hotel,2026-11,,13000.0,,3.0,SYN,Synthetic,True,False
+HPR00046,Murree,Hotel,2026-11,,10500.0,,2.4,SYN,Synthetic,True,False
+HPR00047,Faisalabad,Resort,2026-11,,13000.0,,4.4,SYN,Synthetic,True,False
+HPR00048,Murree,Hotel,2026-11,,12300.0,,3.9,SYN,Synthetic,True,False
+HPR00049,Karachi,Guest House,2026-11,,8800.0,,3.9,SYN,Synthetic,True,False
+HPR00050,Rawalpindi,Hotel,2026-11,,12500.0,,4.3,SYN,Synthetic,True,False
+HPR00051,Peshawar,Guest House,2026-11,,4300.0,,3.3,SYN,Synthetic,True,False
+HPR00052,Rawalpindi,Guest House,2026-11,,4700.0,,4.2,SYN,Synthetic,True,False
+HPR00053,Lahore,Resort,2026-11,,17500.0,,5.0,SYN,Synthetic,True,False
+HPR00054,Karachi,Hotel,2026-11,,13200.0,,3.4,SYN,Synthetic,True,False
+HPR00055,Peshawar,Glamping,2026-11,,6300.0,,2.4,SYN,Synthetic,True,False
+HPR00056,Rawalpindi,Guest House,2026-11,,5500.0,,4.2,SYN,Synthetic,True,False
+HPR00057,Lahore,Hotel,2026-11,,8200.0,,,SYN,Synthetic,True,False
+HPR00058,Murree,Glamping,2026-11,,10900.0,,5.0,SYN,Synthetic,True,False
+HPR00059,Hunza,Hotel,2026-11,,19100.0,,3.7,SYN,Synthetic,True,False
+HPR00060,Skardu,Glamping,2026-11,,6700.0,,,SYN,Synthetic,True,False
+HPR00061,Karachi,Glamping,2026-11,,7200.0,,4.6,SYN,Synthetic,True,False
+HPR00062,Lahore,Hotel,2026-11,,12700.0,,3.7,SYN,Synthetic,True,False
+HPR00063,Murree,Hotel,2026-11,,8500.0,,3.4,SYN,Synthetic,True,False
+HPR00064,Islamabad,Resort,2026-11,,14100.0,,5.0,SYN,Synthetic,True,False
+HPR00065,Islamabad,Hotel,2026-11,,15600.0,,2.8,SYN,Synthetic,True,False
+HPR00066,Karachi,Hotel,2026-11,,15400.0,,3.9,SYN,Synthetic,True,False
+HPR00067,Faisalabad,Guest House,2026-11,,5400.0,,,SYN,Synthetic,True,False
+HPR00068,Murree,Guest House,2026-11,,8100.0,,3.2,SYN,Synthetic,True,False
+HPR00069,Islamabad,Guest House,2026-11,,3700.0,,3.8,SYN,Synthetic,True,False
+HPR00070,Faisalabad,Resort,2026-11,,20700.0,,3.3,SYN,Synthetic,True,False
+HPR00071,Islamabad,Guest House,2026-11,,4600.0,,4.3,SYN,Synthetic,True,False
+HPR00072,Karachi,Resort,2026-11,,18700.0,,4.3,SYN,Synthetic,True,False
+HPR00073,Murree,Glamping,2026-11,,8000.0,,4.3,SYN,Synthetic,True,False
+HPR00074,Karachi,Resort,2026-11,,18100.0,,3.5,SYN,Synthetic,True,False
+HPR00075,Swat,Guest House,2026-11,,2000.0,,3.9,SYN,Synthetic,True,False
+HPR00076,Peshawar,Hotel,2026-11,,13700.0,,4.0,SYN,Synthetic,True,False
+HPR00077,Hunza,Hotel,2026-11,,17400.0,,4.0,SYN,Synthetic,True,False
+HPR00078,Karachi,Hotel,2026-11,,12400.0,,3.9,SYN,Synthetic,True,False
+HPR00079,Rawalpindi,Hotel,2026-11,,16900.0,,4.3,SYN,Synthetic,True,False
+HPR00080,Murree,Guest House,2026-11,,5100.0,,3.9,SYN,Synthetic,True,False
+HPR00081,Skardu,Glamping,2026-11,,10000.0,,3.4,SYN,Synthetic,True,False
+HPR00082,Murree,Hotel,2026-11,,18700.0,,3.7,SYN,Synthetic,True,False
+HPR00083,Karachi,Hotel,2026-11,,13900.0,,4.7,SYN,Synthetic,True,False
+HPR00084,Faisalabad,Glamping,2026-11,,7000.0,,3.7,SYN,Synthetic,True,False
+HPR00085,Swat,Hotel,2026-11,,15700.0,,4.1,SYN,Synthetic,True,False
+HPR00086,Rawalpindi,Guest House,2026-11,,11100.0,,4.7,SYN,Synthetic,True,False
+HPR00087,Rawalpindi,Hotel,2026-11,,15800.0,,4.2,SYN,Synthetic,True,False
+HPR00088,Islamabad,Hotel,2026-11,,12200.0,,3.1,SYN,Synthetic,True,False
+HPR00089,Lahore,Hotel,2026-11,,10200.0,,3.9,SYN,Synthetic,True,False
+HPR00090,Murree,Guest House,2026-11,,8200.0,,4.3,SYN,Synthetic,True,False
+HPR00091,Rawalpindi,Guest House,2026-11,,6400.0,,4.1,SYN,Synthetic,True,False
+HPR00092,Islamabad,Guest House,2026-11,,8900.0,,3.5,SYN,Synthetic,True,False
+HPR00093,Lahore,Guest House,2026-11,,5000.0,,4.6,SYN,Synthetic,True,False
+HPR00094,,Glamping,2026-11,,8500.0,,2.7,SYN,Synthetic,True,False
+HPR00095,Lahore,Guest House,2026-11,,2900.0,,4.2,SYN,Synthetic,True,False
+HPR00096,Islamabad,Hotel,2026-11,,13600.0,,4.4,SYN,Synthetic,True,False
+HPR00097,Karachi,Glamping,2026-11,,10400.0,,,SYN,Synthetic,True,False
+HPR00098,Islamabad,Glamping,2026-11,,7300.0,,3.8,SYN,Synthetic,True,False
+HPR00099,Hunza,Hotel,2026-11,,9700.0,,5.0,SYN,Synthetic,True,False
+HPR00100,Swat,Hotel,2026-11,,15800.0,,3.0,SYN,Synthetic,True,False
+HPR00101,Islamabad,Guest House,2026-11,,8900.0,,4.7,SYN,Synthetic,True,False
+HPR00102,Hunza,Guest House,2026-11,,5800.0,,3.4,SYN,Synthetic,True,False
+HPR00103,Islamabad,Resort,2026-11,,15300.0,,4.2,SYN,Synthetic,True,False
+HPR00104,Islamabad,Hotel,2026-11,,13100.0,,4.1,SYN,Synthetic,True,False
+HPR00105,Islamabad,Hotel,2026-11,,8900.0,,4.2,SYN,Synthetic,True,False
+HPR00106,Murree,Guest House,2026-11,,8100.0,,4.3,SYN,Synthetic,True,False
+HPR00107,Rawalpindi,Resort,2026-11,,57200.0,,5.0,SYN,Synthetic,True,False
+HPR00108,,Hotel,2026-11,,30400.0,,,SYN,Synthetic,True,False
+HPR00109,Murree,Guest House,2026-11,,3800.0,,4.0,SYN,Synthetic,True,False
+HPR00110,,Hotel,2026-11,,11800.0,,4.3,SYN,Synthetic,True,False
+HPR00111,Islamabad,Hotel,2026-11,,20400.0,,4.4,SYN,Synthetic,True,False
+HPR00112,Murree,Resort,2026-11,,34000.0,,,SYN,Synthetic,True,False
+HPR00113,Faisalabad,Resort,2026-11,,21500.0,,4.6,SYN,Synthetic,True,False
+HPR00114,Islamabad,Hotel,2026-11,,15100.0,,3.3,SYN,Synthetic,True,False
+HPR00115,Swat,Hotel,2026-11,,9800.0,,4.6,SYN,Synthetic,True,False
+HPR00116,Islamabad,Guest House,2026-11,,6800.0,,5.0,SYN,Synthetic,True,False
+HPR00117,Karachi,Guest House,2026-11,,4200.0,,3.4,SYN,Synthetic,True,False
+HPR00118,Lahore,Guest House,2026-11,,4800.0,,4.4,SYN,Synthetic,True,False
+HPR00119,Lahore,Guest House,2026-11,,10100.0,,3.8,SYN,Synthetic,True,False
+HPR00120,Lahore,Hotel,2026-11,,29200.0,,3.9,SYN,Synthetic,True,False
+HPR00121,Rawalpindi,Hotel,2026-11,,11000.0,,4.2,SYN,Synthetic,True,False
+HPR00122,Rawalpindi,Hotel,2026-11,,13000.0,,2.8,SYN,Synthetic,True,False
+HPR00123,Karachi,Glamping,2026-11,,6200.0,,3.7,SYN,Synthetic,True,False
+HPR00124,Swat,Hotel,2026-11,,15800.0,,3.9,SYN,Synthetic,True,False
+HPR00125,Karachi,Guest House,2026-11,,5700.0,,4.4,SYN,Synthetic,True,False
+HPR00126,Karachi,Guest House,2026-11,,3900.0,,,SYN,Synthetic,True,False
+HPR00127,Faisalabad,Glamping,2026-11,,14500.0,,4.5,SYN,Synthetic,True,False
+HPR00128,Lahore,Glamping,2026-11,,9100.0,,4.0,SYN,Synthetic,True,False
+HPR00129,Swat,Hotel,2026-11,,16300.0,,3.1,SYN,Synthetic,True,False
+HPR00130,Lahore,Hotel,2026-11,,13700.0,,4.1,SYN,Synthetic,True,False
+HPR00131,Swat,Guest House,2026-11,,2300.0,,4.7,SYN,Synthetic,True,False
+HPR00132,Hunza,Resort,2026-11,,33800.0,,5.0,SYN,Synthetic,True,False
+HPR00133,Murree,Glamping,2026-11,,10200.0,,3.6,SYN,Synthetic,True,False
+HPR00134,Swat,Hotel,2026-11,,10400.0,,4.0,SYN,Synthetic,True,False
+HPR00135,Karachi,Hotel,2026-11,,141600.0,,4.2,SYN,Synthetic,True,True
+HPR00136,Karachi,Guest House,2026-11,,4900.0,,3.7,SYN,Synthetic,True,False
+HPR00137,Rawalpindi,Guest House,2026-11,,3200.0,,4.5,SYN,Synthetic,True,False
+HPR00138,Islamabad,Hotel,2026-11,,15900.0,,3.8,SYN,Synthetic,True,False
+HPR00139,Karachi,Glamping,2026-11,,6900.0,,3.8,SYN,Synthetic,True,False
+HPR00140,Karachi,Hotel,2026-11,,20400.0,,3.9,SYN,Synthetic,True,False
+HPR00141,Lahore,Glamping,2026-11,,10200.0,,4.0,SYN,Synthetic,True,False
+HPR00142,Islamabad,Glamping,2026-11,,9100.0,,4.8,SYN,Synthetic,True,False
+HPR00143,Peshawar,Hotel,2026-11,,16600.0,,4.9,SYN,Synthetic,True,False
+HPR00144,Lahore,Hotel,2026-11,,8600.0,,3.8,SYN,Synthetic,True,False
+HPR00145,Lahore,Glamping,2026-11,,23200.0,,3.8,SYN,Synthetic,True,True
+HPR00146,Lahore,Hotel,2026-11,,10600.0,,4.1,SYN,Synthetic,True,False
+HPR00147,Rawalpindi,Hotel,2026-11,,6600.0,,4.5,SYN,Synthetic,True,False
+HPR00148,Lahore,Hotel,2026-11,,23000.0,,3.4,SYN,Synthetic,True,False
+HPR00149,Karachi,Glamping,2026-11,,9000.0,,3.6,SYN,Synthetic,True,False
+HPR00150,Islamabad,Hotel,2026-11,,10600.0,,4.7,SYN,Synthetic,True,False
+HPR00151,Skardu,Resort,2026-11,,18200.0,,3.8,SYN,Synthetic,True,False
+HPR00152,Islamabad,Resort,2026-11,,230400.0,,4.3,SYN,Synthetic,True,True
+HPR00153,Karachi,Hotel,2026-11,,9700.0,,3.1,SYN,Synthetic,True,False
+HPR00154,Lahore,Resort,2026-11,,22400.0,,3.5,SYN,Synthetic,True,False
+HPR00155,Peshawar,Hotel,2026-11,,16900.0,,4.9,SYN,Synthetic,True,False
+HPR00156,Lahore,Glamping,2026-11,,7200.0,,4.3,SYN,Synthetic,True,False
+HPR00157,Lahore,Hotel,2026-11,,15600.0,,4.1,SYN,Synthetic,True,False
+HPR00158,Faisalabad,Guest House,2026-11,,3900.0,,4.7,SYN,Synthetic,True,False
+HPR00159,Lahore,Hotel,2026-11,,8700.0,,4.1,SYN,Synthetic,True,False
+HPR00160,Rawalpindi,Guest House,2026-11,,6900.0,,3.5,SYN,Synthetic,True,False
+HPR00161,Lahore,Hotel,2026-11,,18500.0,,3.6,SYN,Synthetic,True,False
+HPR00162,Hunza,Hotel,2026-11,,11300.0,,3.5,SYN,Synthetic,True,False
+HPR00163,Islamabad,Glamping,2026-11,,8900.0,,3.5,SYN,Synthetic,True,False
+HPR00164,Karachi,Guest House,2026-11,,4300.0,,4.9,SYN,Synthetic,True,False
+HPR00165,Karachi,Hotel,2026-11,,9000.0,,5.0,SYN,Synthetic,True,False
+HPR00166,Islamabad,Glamping,2026-11,,14000.0,,4.7,SYN,Synthetic,True,False
+HPR00167,Karachi,Hotel,2026-11,,15900.0,,3.3,SYN,Synthetic,True,False
+HPR00168,Faisalabad,Resort,2026-11,,22300.0,,4.2,SYN,Synthetic,True,False
+HPR00169,Skardu,Guest House,2026-11,,8000.0,,3.6,SYN,Synthetic,True,False
+HPR00170,Islamabad,Hotel,2026-11,,13900.0,,3.7,SYN,Synthetic,True,False
+HPR00171,Peshawar,Hotel,2026-11,,22100.0,,5.0,SYN,Synthetic,True,False
+HPR00172,Lahore,Hotel,2026-11,,9800.0,,3.4,SYN,Synthetic,True,False
+HPR00173,Karachi,Guest House,2026-11,,6300.0,,4.1,SYN,Synthetic,True,False
+HPR00174,Peshawar,Hotel,2026-11,,17300.0,,3.3,SYN,Synthetic,True,False
+HPR00175,Lahore,Guest House,2026-11,,4600.0,,4.0,SYN,Synthetic,True,False
+HPR00176,Rawalpindi,Guest House,2026-11,,7400.0,,3.9,SYN,Synthetic,True,False
+HPR00177,Karachi,Guest House,2026-11,,3200.0,,4.9,SYN,Synthetic,True,False
+HPR00178,Lahore,Hotel,2026-11,,9900.0,,5.0,SYN,Synthetic,True,False
+HPR00179,Lahore,Hotel,2026-11,,15400.0,,4.4,SYN,Synthetic,True,False
+HPR00180,Lahore,Hotel,2026-11,,14200.0,,5.0,SYN,Synthetic,True,False
+HPR00181,Peshawar,Resort,2026-11,,13500.0,,3.9,SYN,Synthetic,True,False
+HPR00182,Murree,Hotel,2026-11,,10500.0,,,SYN,Synthetic,True,False
+HPR00183,Karachi,Glamping,2026-11,,10100.0,,3.4,SYN,Synthetic,True,False
+HPR00184,Hunza,Guest House,2026-11,,8100.0,,4.4,SYN,Synthetic,True,False
+HPR00185,Lahore,Glamping,2026-11,,8200.0,,4.0,SYN,Synthetic,True,False
+HPR00186,Peshawar,Guest House,2026-11,,9000.0,,3.3,SYN,Synthetic,True,False
+HPR00187,Karachi,Guest House,2026-11,,5400.0,,4.5,SYN,Synthetic,True,False
+HPR00188,Karachi,Guest House,2026-11,,4800.0,,4.7,SYN,Synthetic,True,False
+HPR00189,Karachi,Hotel,2026-11,,18100.0,,3.8,SYN,Synthetic,True,False
+HPR00190,Rawalpindi,Hotel,2026-11,,8900.0,,5.0,SYN,Synthetic,True,False
+HPR00191,Lahore,Guest House,2026-11,,4900.0,,3.9,SYN,Synthetic,True,False
+HPR00192,Karachi,Hotel,2026-11,,12000.0,,3.4,SYN,Synthetic,True,False
+HPR00193,Islamabad,Glamping,2026-11,,166800.0,,4.6,SYN,Synthetic,True,True
+HPR00194,Hunza,Guest House,2026-11,,4500.0,,,SYN,Synthetic,True,False
+HPR00195,Hunza,Guest House,2026-11,,3000.0,,,SYN,Synthetic,True,False
+HPR00196,Karachi,Guest House,2026-11,,5200.0,,3.5,SYN,Synthetic,True,False
+HPR00197,Lahore,Hotel,2026-11,,9900.0,,4.0,SYN,Synthetic,True,False
+HPR00198,Karachi,Resort,2026-11,,31300.0,,4.7,SYN,Synthetic,True,False
+HPR00199,Rawalpindi,Hotel,2026-11,,18100.0,,3.7,SYN,Synthetic,True,False
+HPR00200,Murree,Hotel,2026-11,,11600.0,,4.3,SYN,Synthetic,True,False
+HPR00201,Lahore,Hotel,2026-11,,10100.0,,3.9,SYN,Synthetic,True,False
+HPR00202,,Resort,2026-11,,15800.0,,4.8,SYN,Synthetic,True,False
+HPR00203,Skardu,Guest House,2026-11,,5200.0,,4.3,SYN,Synthetic,True,False
+HPR00204,Karachi,Hotel,2026-11,,15700.0,,4.5,SYN,Synthetic,True,False
+HPR00205,Karachi,Guest House,2026-11,,9900.0,,5.0,SYN,Synthetic,True,False
+HPR00206,Islamabad,Guest House,2026-11,,18400.0,,4.5,SYN,Synthetic,True,False
+HPR00207,Lahore,Glamping,2026-11,,7500.0,,4.2,SYN,Synthetic,True,False
+HPR00208,Karachi,Hotel,2026-11,,14700.0,,4.0,SYN,Synthetic,True,False
+HPR00209,Faisalabad,Guest House,2026-11,,4400.0,,4.0,SYN,Synthetic,True,False
+HPR00210,Peshawar,Hotel,2026-11,,8400.0,,4.3,SYN,Synthetic,True,False
+HPR00211,Islamabad,Glamping,2026-11,,9300.0,,4.2,SYN,Synthetic,True,False
+HPR00212,Lahore,Guest House,2026-11,,5400.0,,4.3,SYN,Synthetic,True,False
+HPR00213,Karachi,Resort,2026-11,,23200.0,,,SYN,Synthetic,True,False
+HPR00214,Murree,Hotel,2026-11,,24700.0,,4.5,SYN,Synthetic,True,False
+HPR00215,Rawalpindi,Hotel,2026-11,,208800.0,,3.9,SYN,Synthetic,True,True
+HPR00216,Lahore,Guest House,2026-11,,10000.0,,4.6,SYN,Synthetic,True,False
+HPR00217,Karachi,Guest House,2026-11,,6300.0,,4.1,SYN,Synthetic,True,False
+HPR00218,Swat,Hotel,2026-11,,18300.0,,,SYN,Synthetic,True,False
+HPR00219,Faisalabad,Glamping,2026-11,,6400.0,,4.7,SYN,Synthetic,True,False
+HPR00220,Hunza,Resort,2026-11,,24500.0,,5.0,SYN,Synthetic,True,False
+HPR00221,Hunza,Hotel,2026-11,,12100.0,,3.9,SYN,Synthetic,True,False
+HPR00222,Rawalpindi,Hotel,2026-11,,12200.0,,3.6,SYN,Synthetic,True,False
+HPR00223,Rawalpindi,Resort,2026-11,,24800.0,,3.9,SYN,Synthetic,True,False
+HPR00224,Rawalpindi,Resort,2026-11,,18500.0,,,SYN,Synthetic,True,False
+HPR00225,Karachi,Hotel,2026-11,,12700.0,,4.0,SYN,Synthetic,True,False
+HPR00226,Karachi,Resort,2026-11,,18000.0,,3.8,SYN,Synthetic,True,False
+HPR00227,Lahore,Hotel,2026-11,,13100.0,,5.0,SYN,Synthetic,True,False
+HPR00228,Lahore,Hotel,2026-11,,11000.0,,3.9,SYN,Synthetic,True,False
+HPR00229,Karachi,Hotel,2026-11,,10700.0,,5.0,SYN,Synthetic,True,False
+HPR00230,Karachi,Resort,2026-11,,36400.0,,3.4,SYN,Synthetic,True,False
+HPR00231,Lahore,Resort,2026-11,,19700.0,,,SYN,Synthetic,True,False
+HPR00232,Islamabad,Resort,2026-11,,16600.0,,4.0,SYN,Synthetic,True,False
+HPR00233,Rawalpindi,Hotel,2026-11,,6500.0,,3.2,SYN,Synthetic,True,False
+HPR00234,Hunza,Hotel,2026-11,,13700.0,,4.3,SYN,Synthetic,True,False
+HPR00235,Islamabad,Hotel,2026-11,,14600.0,,3.2,SYN,Synthetic,True,False
+HPR00236,Karachi,Hotel,2026-11,,17200.0,,4.8,SYN,Synthetic,True,False
+HPR00237,Karachi,Hotel,2026-11,,12700.0,,4.3,SYN,Synthetic,True,False
+HPR00238,Murree,Resort,2026-11,,17600.0,,3.3,SYN,Synthetic,True,False
+HPR00239,Hunza,Resort,2026-11,,24200.0,,4.1,SYN,Synthetic,True,False
+HPR00240,Lahore,Hotel,2026-11,,15000.0,,4.8,SYN,Synthetic,True,False
+HPR00241,Karachi,Guest House,2026-11,,5300.0,,4.4,SYN,Synthetic,True,False
+HPR00242,Swat,Resort,2026-11,,27300.0,,3.6,SYN,Synthetic,True,False
+HPR00243,Peshawar,Guest House,2026-11,,5600.0,,3.9,SYN,Synthetic,True,False
+HPR00244,Faisalabad,Resort,2026-11,,23700.0,,4.8,SYN,Synthetic,True,False
+HPR00245,Islamabad,Hotel,2026-11,,21500.0,,3.1,SYN,Synthetic,True,False
+HPR00246,Islamabad,Resort,2026-11,,32300.0,,3.7,SYN,Synthetic,True,False
+HPR00247,Skardu,Hotel,2026-11,,8900.0,,,SYN,Synthetic,True,False
+HPR00248,Lahore,Guest House,2026-11,,2500.0,,3.8,SYN,Synthetic,True,False
+HPR00249,Islamabad,Guest House,2026-11,,4600.0,,3.1,SYN,Synthetic,True,False
+HPR00250,Karachi,Guest House,2026-11,,5900.0,,2.8,SYN,Synthetic,True,False
+HPR00251,Rawalpindi,Hotel,2026-11,,13300.0,,3.9,SYN,Synthetic,True,False
+HPR00252,Murree,Guest House,2026-11,,9200.0,,4.2,SYN,Synthetic,True,False
+HPR00253,Lahore,Hotel,2026-11,,13900.0,,2.9,SYN,Synthetic,True,False
+HPR00254,Karachi,Hotel,2026-11,,14200.0,,3.9,SYN,Synthetic,True,False
+HPR00255,Karachi,Hotel,2026-11,,9400.0,,3.1,SYN,Synthetic,True,False
+HPR00256,Islamabad,Resort,2026-11,,34500.0,,,SYN,Synthetic,True,False
+HPR00257,Islamabad,Glamping,2026-11,,7600.0,,3.8,SYN,Synthetic,True,False
+HPR00258,Lahore,Glamping,2026-11,,14000.0,,3.6,SYN,Synthetic,True,False
+HPR00259,Karachi,Hotel,2026-11,,15800.0,,4.1,SYN,Synthetic,True,False
+HPR00260,Peshawar,Glamping,2026-11,,6500.0,,4.2,SYN,Synthetic,True,False
+HPR00261,Lahore,Hotel,2026-11,,14400.0,,4.3,SYN,Synthetic,True,False
+HPR00262,Karachi,Resort,2026-11,,39100.0,,3.3,SYN,Synthetic,True,False

@@ -1,0 +1,13 @@
+series,method,step,forecast,lower,upper,status
+Lahore occupancy (%),naive,1,64.0,55.08,72.92,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore occupancy (%),naive,2,64.0,55.08,72.92,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore occupancy (%),mean,1,56.12,44.63,67.62,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore occupancy (%),mean,2,56.12,44.63,67.62,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore occupancy (%),drift,1,63.14,49.34,76.95,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore occupancy (%),drift,2,62.29,48.48,76.09,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore ADR (USD),naive,1,91.0,73.99,108.01,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore ADR (USD),naive,2,91.0,73.99,108.01,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore ADR (USD),mean,1,52.25,27.45,77.05,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore ADR (USD),mean,2,52.25,27.45,77.05,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore ADR (USD),drift,1,96.86,79.92,113.8,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"
+Lahore ADR (USD),drift,2,102.71,85.77,119.66,"INDICATIVE - NOT VALIDATED (4 backtest points; band = +/- backtest RMSE, not a prediction interval)"

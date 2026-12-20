@@ -1,0 +1,23 @@
+dataset,column,dtype,description,source
+raw_hospitality_data / cleaned_hospitality_data,business_id,string,Unique synthetic business id (SYNxxxxx),SYN
+,business_name,string,Synthetic business name,SYN
+,category,string,"Business category (canonical after cleaning: Hotel, Guest House, Resort, Restaurant, Cafe, Fast Food, Cloud Kitchen, Wedding Hall, Glamping)",SYN
+,city,string,City or destination (canonical after cleaning),SYN
+,latitude / longitude,float,Synthetic coordinates jittered around approximate city centres,SYN
+,rating,float,"Synthetic customer rating, valid range 1-5",SYN
+,review_count,Int64,Synthetic review count,SYN
+,price_band,string,Synthetic price band $ to $$$$,SYN
+,room_price_pkr,float,"Synthetic nightly room price (lodging categories only), PKR",SYN
+,avg_meal_price_pkr,float,"Synthetic average spend per head/meal (food categories), PKR",SYN
+,scraped_date,datetime,Synthetic collection date (mixed formats in raw),SYN
+,is_synthetic / data_origin,bool / string,Always True / 'SYN' in business-level files,SYN
+cleaned only,"city_raw, rating_raw",string/float,Original values preserved before correction,cleaning
+cleaned only,"coord_valid, room_price_outlier, meal_price_outlier",bool,Validation / outlier flags (records kept),cleaning
+tourism_data,"year, period_type, metric, geography, value, unit",mixed,Long-format tourism/market indicators,see source_id
+city_market_data,"city, metric, value, unit, period",mixed,Long-format city indicators (real aggregates only),see source_id
+hotel_pricing_data,"adr_usd, adr_pkr, occupancy_pct, rating, price_outlier_flag",float/bool,"Real ADR/occupancy aggregates (S4, S6) plus synthetic listing prices; separate by is_synthetic","S4,S6,SYN"
+investment_cost_data,"business_type, cost_item, value, unit, scenario",mixed,"Real cost anchors (wages, tariffs, taxes, rates) plus planning assumptions (A1)",see source_id
+competitor_data,"city, category, competitor_count, share_of_category, avg_rating, median_price_pkr",mixed,Competitor density from SYNTHETIC records; test only,SYN
+all,source_id,string,Key into source_register.csv,
+all,observation_type,string,Observed | Proxy | Assumption | Synthetic,
+all,is_synthetic,bool,True = generated test data,

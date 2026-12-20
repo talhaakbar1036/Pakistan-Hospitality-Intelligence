@@ -1,0 +1,14 @@
+series,method,MAE,RMSE,MAPE_pct,n_test,task,data,model,note,silhouette,test_silhouette,noise_only_silhouette
+Lahore ADR (USD),drift,14.741666666666667,16.942066317634076,22.846152187184796,4.0,demand_forecast,REAL n=8,drift,4 test points; cannot rank methods,,,
+Lahore ADR (USD),mean,19.07559523809524,24.800410451443955,27.880663779586524,4.0,demand_forecast,REAL n=8,mean,4 test points; cannot rank methods,,,
+Lahore ADR (USD),naive,14.25,17.00735135169495,21.272503915166958,4.0,demand_forecast,REAL n=8,naive,4 test points; cannot rank methods,,,
+Lahore occupancy (%),drift,11.841666666666667,13.806409542109217,22.67429641812865,4.0,demand_forecast,REAL n=8,drift,4 test points; cannot rank methods,,,
+Lahore occupancy (%),mean,8.283333333333333,11.490043999528945,18.725176656920077,4.0,demand_forecast,REAL n=8,mean,4 test points; cannot rank methods,,,
+Lahore occupancy (%),naive,7.0,8.916277250063503,12.773361354775828,4.0,demand_forecast,REAL n=8,naive,4 test points; cannot rank methods,,,
+,,,,,,clustering,SYNTHETIC,k=2,pipeline test,0.4555831381193391,0.4714168746506845,0.30604569468292114
+,,,,,,clustering,SYNTHETIC,k=3,pipeline test,0.3155517113755899,0.34970397583797747,0.33195439537749294
+,,,,,,clustering,SYNTHETIC,k=4,pipeline test,0.32447844973530343,0.3120267190342069,0.32062029008101983
+,,,,,,clustering,SYNTHETIC,k=5,pipeline test,0.28911327563452466,0.2436479309303021,0.32805446972821595
+,,,,,,clustering,SYNTHETIC,k=6,pipeline test,0.2964995800464481,0.2386977725212994,0.3407706798702252
+,,,,,,clustering,SYNTHETIC,k=7,pipeline test,0.27991818503551164,0.2335884755043366,0.3401973177855645
+,,,,,,clustering,SYNTHETIC,k=8,pipeline test,0.28098404340743793,0.23630720248836024,0.33389658757095664

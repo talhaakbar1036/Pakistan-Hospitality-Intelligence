@@ -1,0 +1,49 @@
+scope,metric,value,unit,period,source_id,observation_type
+Lahore,population,13000000.0,people (approx.),census 2023,S4,Observed
+Lahore,hotel_rooms_total,4000.0,rooms (approx.),Q3 2025,S4,Observed
+Lahore,wedding_halls,500.0,halls (approx.),n/d,S27,Observed
+Lahore,hotel_occupancy_4_5_star,75.0,percent (70-80% range midpoint),FY2024-25,S4,Observed
+Islamabad,airbnb_active_listings,860.0,listings,TTM to Jul 2026,S6,Proxy
+Islamabad,airbnb_occupancy,23.8,percent,TTM to Jul 2026,S6,Proxy
+Islamabad,airbnb_adr,57.0,USD,TTM to Jul 2026,S6,Proxy
+Islamabad,airbnb_revpar,13.0,USD,TTM to Jul 2026,S6,Proxy
+Karachi,airbnb_active_listings,337.0,listings,TTM to Jul 2026,S6,Proxy
+Karachi,airbnb_occupancy,29.2,percent,TTM to Jul 2026,S6,Proxy
+Karachi,airbnb_adr_division,74.0,USD,TTM to Jul 2026,S6,Proxy
+Karachi,airbnb_revpar_division,21.0,USD,TTM to Jul 2026,S6,Proxy
+Karachi,wedding_sector_value,33.0,PKR billion,2025,S24,Proxy
+Hunza,registered_hotels,80.0,hotels,c. 2023,S10,Observed
+Murree,booking_com_listings,206.0,properties,Nov 2026,S30,Proxy
+all,minimum_wage_federal_FY27,40700.0,PKR/month,,S16,Observed
+all,minimum_wage_sindh_FY27,43000.0,PKR/month,,S17,Observed
+all,minimum_wage_kp_FY27,45000.0,PKR/month,,S18,Observed
+all,commercial_electricity_base_tariff_FY26,45.43,PKR/kWh,,S20,Observed
+all,policy_rate_dec_2026,12.0,percent,,S19,Observed
+all,cpi_inflation_nov_2026,9.74,percent,,S19,Observed
+wedding_hall,event_withholding_tax_filers,10.0,percent of event bill,,S23,Observed
+wedding_hall,event_withholding_tax_nonfilers,20.0,percent of event bill,,S23,Observed
+hotel_wedding_hall_guesthouse,kmc_proposed_levy,1.0,percent of bill,,S25,Proxy
+cloud_kitchen,initial_capital,6000000.0,PKR,,A1,Assumption
+cloud_kitchen,"fixed_annual: staff (8 x 50,000 x 12)",4800000.0,PKR/year,,A1,Assumption
+cloud_kitchen,fixed_annual: rent,1800000.0,PKR/year,,A1,Assumption
+cloud_kitchen,"fixed_annual: electricity (2,500 kWh x 50 x 12)",1500000.0,PKR/year,,A1,Assumption
+cloud_kitchen,fixed_annual: gas,480000.0,PKR/year,,A1,Assumption
+cloud_kitchen,fixed_annual: admin/software/marketing,960000.0,PKR/year,,A1,Assumption
+cloud_kitchen,cogs_pct,0.35,share of revenue,,A1,Assumption
+cloud_kitchen,other_variable_pct,0.27,share of revenue,,A1,Assumption
+cloud_kitchen,discount_rate,0.2,rate,,A1,Assumption
+hotel,initial_capital,250000000.0,PKR,,A1,Assumption
+hotel,"fixed_annual: staff (75 x 65,000 x 12)",58500000.0,PKR/year,,A1,Assumption
+hotel,fixed_annual: rent,36000000.0,PKR/year,,A1,Assumption
+hotel,fixed_annual: utilities,18000000.0,PKR/year,,A1,Assumption
+hotel,fixed_annual: maintenance/admin/marketing,20000000.0,PKR/year,,A1,Assumption
+hotel,cogs_pct,0.12,share of revenue,,A1,Assumption
+hotel,other_variable_pct,0.18,share of revenue,,A1,Assumption
+hotel,discount_rate,0.2,rate,,A1,Assumption
+seasonal_lodge,initial_capital,45000000.0,PKR,,A1,Assumption
+seasonal_lodge,fixed_annual: staff,4500000.0,PKR/year,,A1,Assumption
+seasonal_lodge,fixed_annual: maintenance/power,2500000.0,PKR/year,,A1,Assumption
+seasonal_lodge,fixed_annual: marketing,800000.0,PKR/year,,A1,Assumption
+seasonal_lodge,cogs_pct,0.1,share of revenue,,A1,Assumption
+seasonal_lodge,other_variable_pct,0.15,share of revenue,,A1,Assumption
+seasonal_lodge,discount_rate,0.2,rate,,A1,Assumption

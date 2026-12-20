@@ -1,0 +1,86 @@
+city,category,competitors,avg_rating,median_price,share_of_city,is_synthetic
+Faisalabad,Cafe,10,3.95,1160.0,0.164,True
+Faisalabad,Cloud Kitchen,4,3.5,950.0,0.066,True
+Faisalabad,Fast Food,13,4.0,970.0,0.213,True
+Faisalabad,Glamping,4,4.2,6950.0,0.066,True
+Faisalabad,Guest House,4,3.8,4900.0,0.066,True
+Faisalabad,Resort,5,4.26,21500.0,0.082,True
+Faisalabad,Restaurant,13,4.05,1800.0,0.213,True
+Faisalabad,Wedding Hall,8,4.01,1675.0,0.131,True
+Hunza,Cafe,9,4.04,1000.0,0.2,True
+Hunza,Cloud Kitchen,3,4.0,1110.0,0.067,True
+Hunza,Fast Food,3,3.7,680.0,0.067,True
+Hunza,Guest House,5,3.9,5800.0,0.111,True
+Hunza,Hotel,6,4.07,12900.0,0.133,True
+Hunza,Resort,3,4.7,24500.0,0.067,True
+Hunza,Restaurant,11,3.92,1840.0,0.244,True
+Hunza,Wedding Hall,5,4.12,990.0,0.111,True
+Islamabad,Cafe,12,3.91,1290.0,0.117,True
+Islamabad,Cloud Kitchen,6,4.24,1290.0,0.058,True
+Islamabad,Fast Food,11,4.08,840.0,0.107,True
+Islamabad,Glamping,8,4.3,9200.0,0.078,True
+Islamabad,Guest House,9,4.08,6800.0,0.087,True
+Islamabad,Hotel,13,3.78,13900.0,0.126,True
+Islamabad,Resort,6,4.24,24450.0,0.058,True
+Islamabad,Restaurant,27,3.87,1790.0,0.262,True
+Islamabad,Wedding Hall,11,4.0,1890.0,0.107,True
+Karachi,Cafe,22,4.1,1275.0,0.162,True
+Karachi,Cloud Kitchen,9,3.97,1210.0,0.066,True
+Karachi,Fast Food,14,3.63,815.0,0.103,True
+Karachi,Glamping,9,3.82,9000.0,0.066,True
+Karachi,Guest House,17,4.09,5300.0,0.125,True
+Karachi,Hotel,21,4.02,13900.0,0.154,True
+Karachi,Resort,9,3.79,23200.0,0.066,True
+Karachi,Restaurant,30,4.13,1520.0,0.221,True
+Karachi,Wedding Hall,5,3.56,2030.0,0.037,True
+Lahore,Cafe,10,3.93,1135.0,0.097,True
+Lahore,Cloud Kitchen,5,3.64,970.0,0.049,True
+Lahore,Fast Food,12,4.16,775.0,0.117,True
+Lahore,Glamping,8,3.91,8650.0,0.078,True
+Lahore,Guest House,10,4.23,4950.0,0.097,True
+Lahore,Hotel,26,4.05,11850.0,0.252,True
+Lahore,Resort,4,4.13,21050.0,0.039,True
+Lahore,Restaurant,22,3.96,1600.0,0.214,True
+Lahore,Wedding Hall,6,3.98,1500.0,0.058,True
+Murree,Cafe,8,4.4,1235.0,0.121,True
+Murree,Cloud Kitchen,3,4.03,1260.0,0.045,True
+Murree,Fast Food,6,3.97,1140.0,0.091,True
+Murree,Glamping,3,4.3,10200.0,0.045,True
+Murree,Guest House,8,3.92,8100.0,0.121,True
+Murree,Hotel,10,3.69,11950.0,0.152,True
+Murree,Resort,2,3.3,25800.0,0.03,True
+Murree,Restaurant,14,3.8,2000.0,0.212,True
+Murree,Wedding Hall,12,3.98,1565.0,0.182,True
+Peshawar,Cafe,6,3.9,1300.0,0.14,True
+Peshawar,Cloud Kitchen,7,3.91,1120.0,0.163,True
+Peshawar,Fast Food,4,3.9,900.0,0.093,True
+Peshawar,Glamping,2,3.3,6400.0,0.047,True
+Peshawar,Guest House,3,3.5,5600.0,0.07,True
+Peshawar,Hotel,6,4.4,16750.0,0.14,True
+Peshawar,Resort,2,3.7,22850.0,0.047,True
+Peshawar,Restaurant,12,4.36,1905.0,0.279,True
+Peshawar,Wedding Hall,1,3.7,2620.0,0.023,True
+Rawalpindi,Cafe,6,3.37,925.0,0.107,True
+Rawalpindi,Cloud Kitchen,1,3.2,1660.0,0.018,True
+Rawalpindi,Fast Food,5,3.92,790.0,0.089,True
+Rawalpindi,Guest House,7,4.16,6400.0,0.125,True
+Rawalpindi,Hotel,15,3.98,13000.0,0.268,True
+Rawalpindi,Resort,4,4.33,27700.0,0.071,True
+Rawalpindi,Restaurant,13,4.08,1750.0,0.232,True
+Rawalpindi,Wedding Hall,5,4.3,1470.0,0.089,True
+Skardu,Cafe,8,4.29,1295.0,0.186,True
+Skardu,Cloud Kitchen,4,4.35,775.0,0.093,True
+Skardu,Fast Food,8,3.98,750.0,0.186,True
+Skardu,Glamping,4,4.2,8450.0,0.093,True
+Skardu,Guest House,2,3.95,6600.0,0.047,True
+Skardu,Hotel,1,,8900.0,0.023,True
+Skardu,Resort,1,3.8,18200.0,0.023,True
+Skardu,Restaurant,9,3.93,1790.0,0.209,True
+Skardu,Wedding Hall,6,3.8,1655.0,0.14,True
+Swat,Cafe,5,3.9,1510.0,0.139,True
+Swat,Cloud Kitchen,3,4.13,1070.0,0.083,True
+Swat,Fast Food,7,3.94,710.0,0.194,True
+Swat,Guest House,3,4.4,2300.0,0.083,True
+Swat,Hotel,8,3.79,15800.0,0.222,True
+Swat,Resort,1,3.6,27300.0,0.028,True
+Swat,Restaurant,9,3.6,1810.0,0.25,True
